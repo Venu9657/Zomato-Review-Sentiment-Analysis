@@ -1,0 +1,1001 @@
+Review ID,Customer Name,Review Text,Rating,Order ID,Restaurant Name
+REV00001,Customer_1,"The delivery was on time, but the packaging was poor.",1,ORD00063,Domino's
+REV00002,Customer_2,Terrible experience! Food was cold and delivery was late.,2,ORD00071,Burger King
+REV00003,Customer_3,Terrible experience! Food was cold and delivery was late.,5,ORD00098,Domino's
+REV00004,Customer_4,Loved the pizza! Will order again.,3,ORD00070,McDonald's
+REV00005,Customer_5,Not satisfied with the delivery time. Food was okay.,1,ORD00069,Pizza Hut
+REV00006,Customer_6,Amazing biryani! Quick delivery and great taste.,3,ORD00080,Pizza Hut
+REV00007,Customer_7,Horrible experience. Will not recommend.,5,ORD00016,Barbeque Nation
+REV00008,Customer_8,Loved the pizza! Will order again.,5,ORD00043,Subway
+REV00009,Customer_9,Terrible experience! Food was cold and delivery was late.,4,ORD00041,Pizza Hut
+REV00010,Customer_10,Horrible experience. Will not recommend.,5,ORD00071,Subway
+REV00011,Customer_11,The pasta was delightful. Delivery could be quicker.,2,ORD00076,Pizza Hut
+REV00012,Customer_12,Not satisfied with the delivery time. Food was okay.,2,ORD00073,Burger King
+REV00013,Customer_13,Terrible experience! Food was cold and delivery was late.,4,ORD00091,McDonald's
+REV00014,Customer_14,Terrible experience! Food was cold and delivery was late.,5,ORD00017,McDonald's
+REV00015,Customer_15,The pasta was delightful. Delivery could be quicker.,1,ORD00052,Domino's
+REV00016,Customer_16,Not satisfied with the delivery time. Food was okay.,1,ORD00028,Pizza Hut
+REV00017,Customer_17,Amazing biryani! Quick delivery and great taste.,1,ORD00012,Barbeque Nation
+REV00018,Customer_18,Loved the pizza! Will order again.,3,ORD00080,Pizza Hut
+REV00019,Customer_19,The pasta was delightful. Delivery could be quicker.,3,ORD00016,Barbeque Nation
+REV00020,Customer_20,"The delivery was on time, but the packaging was poor.",2,ORD00004,Subway
+REV00021,Customer_21,Exceptional service and great taste!,1,ORD00004,Pizza Hut
+REV00022,Customer_22,Horrible experience. Will not recommend.,4,ORD00014,KFC
+REV00023,Customer_23,Loved the pizza! Will order again.,1,ORD00061,Domino's
+REV00024,Customer_24,Loved the pizza! Will order again.,1,ORD00027,Subway
+REV00025,Customer_25,Not satisfied with the delivery time. Food was okay.,3,ORD00086,Burger King
+REV00026,Customer_26,Amazing biryani! Quick delivery and great taste.,3,ORD00064,Subway
+REV00027,Customer_27,Exceptional service and great taste!,5,ORD00055,Domino's
+REV00028,Customer_28,"The delivery was on time, but the packaging was poor.",5,ORD00032,Burger King
+REV00029,Customer_29,Not satisfied with the delivery time. Food was okay.,3,ORD00084,Domino's
+REV00030,Customer_30,Good service but the food quality was average.,4,ORD00056,McDonald's
+REV00031,Customer_31,The food was excellent and delivered on time.,2,ORD00086,Burger King
+REV00032,Customer_32,Good service but the food quality was average.,3,ORD00040,Domino's
+REV00033,Customer_33,Horrible experience. Will not recommend.,2,ORD00073,Domino's
+REV00034,Customer_34,The food was excellent and delivered on time.,2,ORD00060,KFC
+REV00035,Customer_35,The food was excellent and delivered on time.,5,ORD00059,Burger King
+REV00036,Customer_36,Exceptional service and great taste!,2,ORD00062,Domino's
+REV00037,Customer_37,Terrible experience! Food was cold and delivery was late.,1,ORD00071,KFC
+REV00038,Customer_38,Good service but the food quality was average.,5,ORD00008,Domino's
+REV00039,Customer_39,Good service but the food quality was average.,2,ORD00061,KFC
+REV00040,Customer_40,Terrible experience! Food was cold and delivery was late.,5,ORD00077,Barbeque Nation
+REV00041,Customer_41,Exceptional service and great taste!,1,ORD00061,Burger King
+REV00042,Customer_42,Good service but the food quality was average.,1,ORD00098,McDonald's
+REV00043,Customer_43,Not satisfied with the delivery time. Food was okay.,1,ORD00092,Pizza Hut
+REV00044,Customer_44,Not satisfied with the delivery time. Food was okay.,4,ORD00095,Pizza Hut
+REV00045,Customer_45,Horrible experience. Will not recommend.,1,ORD00014,Pizza Hut
+REV00046,Customer_46,Good service but the food quality was average.,1,ORD00057,McDonald's
+REV00047,Customer_47,Exceptional service and great taste!,4,ORD00060,Barbeque Nation
+REV00048,Customer_48,Terrible experience! Food was cold and delivery was late.,3,ORD00017,Pizza Hut
+REV00049,Customer_49,Terrible experience! Food was cold and delivery was late.,3,ORD00045,Burger King
+REV00050,Customer_50,Loved the pizza! Will order again.,2,ORD00039,Domino's
+REV00051,Customer_51,The food was excellent and delivered on time.,5,ORD00082,KFC
+REV00052,Customer_52,"The delivery was on time, but the packaging was poor.",3,ORD00051,Burger King
+REV00053,Customer_53,Loved the pizza! Will order again.,3,ORD00080,KFC
+REV00054,Customer_54,The pasta was delightful. Delivery could be quicker.,3,ORD00003,Subway
+REV00055,Customer_55,Loved the pizza! Will order again.,4,ORD00095,Subway
+REV00056,Customer_56,The food was excellent and delivered on time.,1,ORD00099,McDonald's
+REV00057,Customer_57,Amazing biryani! Quick delivery and great taste.,1,ORD00064,Barbeque Nation
+REV00058,Customer_58,Not satisfied with the delivery time. Food was okay.,5,ORD00050,Barbeque Nation
+REV00059,Customer_59,The pasta was delightful. Delivery could be quicker.,4,ORD00093,KFC
+REV00060,Customer_60,The pasta was delightful. Delivery could be quicker.,4,ORD00075,Barbeque Nation
+REV00061,Customer_61,Horrible experience. Will not recommend.,3,ORD00069,Burger King
+REV00062,Customer_62,Horrible experience. Will not recommend.,4,ORD00006,Domino's
+REV00063,Customer_63,The food was excellent and delivered on time.,2,ORD00063,Domino's
+REV00064,Customer_64,Not satisfied with the delivery time. Food was okay.,4,ORD00057,Pizza Hut
+REV00065,Customer_65,The pasta was delightful. Delivery could be quicker.,4,ORD00048,McDonald's
+REV00066,Customer_66,Horrible experience. Will not recommend.,5,ORD00097,McDonald's
+REV00067,Customer_67,"The delivery was on time, but the packaging was poor.",3,ORD00036,McDonald's
+REV00068,Customer_68,Horrible experience. Will not recommend.,4,ORD00018,Subway
+REV00069,Customer_69,Terrible experience! Food was cold and delivery was late.,4,ORD00093,Pizza Hut
+REV00070,Customer_70,The pasta was delightful. Delivery could be quicker.,3,ORD00099,Domino's
+REV00071,Customer_71,Loved the pizza! Will order again.,4,ORD00049,KFC
+REV00072,Customer_72,The pasta was delightful. Delivery could be quicker.,1,ORD00051,Subway
+REV00073,Customer_73,Exceptional service and great taste!,1,ORD00029,Pizza Hut
+REV00074,Customer_74,The pasta was delightful. Delivery could be quicker.,5,ORD00001,Pizza Hut
+REV00075,Customer_75,Loved the pizza! Will order again.,1,ORD00093,Subway
+REV00076,Customer_76,Exceptional service and great taste!,4,ORD00007,Pizza Hut
+REV00077,Customer_77,Not satisfied with the delivery time. Food was okay.,1,ORD00065,Barbeque Nation
+REV00078,Customer_78,The food was excellent and delivered on time.,1,ORD00013,KFC
+REV00079,Customer_79,Loved the pizza! Will order again.,3,ORD00066,Domino's
+REV00080,Customer_80,Loved the pizza! Will order again.,5,ORD00015,Pizza Hut
+REV00081,Customer_81,Good service but the food quality was average.,1,ORD00037,Barbeque Nation
+REV00082,Customer_82,The pasta was delightful. Delivery could be quicker.,5,ORD00039,KFC
+REV00083,Customer_83,Loved the pizza! Will order again.,4,ORD00053,Subway
+REV00084,Customer_84,Horrible experience. Will not recommend.,2,ORD00030,KFC
+REV00085,Customer_85,The pasta was delightful. Delivery could be quicker.,3,ORD00024,Barbeque Nation
+REV00086,Customer_86,Loved the pizza! Will order again.,5,ORD00091,Burger King
+REV00087,Customer_87,Horrible experience. Will not recommend.,4,ORD00060,Pizza Hut
+REV00088,Customer_88,Not satisfied with the delivery time. Food was okay.,5,ORD00060,Subway
+REV00089,Customer_89,Not satisfied with the delivery time. Food was okay.,5,ORD00050,Subway
+REV00090,Customer_90,Not satisfied with the delivery time. Food was okay.,1,ORD00055,KFC
+REV00091,Customer_91,"The delivery was on time, but the packaging was poor.",5,ORD00007,Subway
+REV00092,Customer_92,Good service but the food quality was average.,1,ORD00094,Subway
+REV00093,Customer_93,The food was excellent and delivered on time.,5,ORD00030,Burger King
+REV00094,Customer_94,Not satisfied with the delivery time. Food was okay.,1,ORD00068,Pizza Hut
+REV00095,Customer_95,"The delivery was on time, but the packaging was poor.",5,ORD00030,McDonald's
+REV00096,Customer_96,Exceptional service and great taste!,2,ORD00046,Pizza Hut
+REV00097,Customer_97,Not satisfied with the delivery time. Food was okay.,3,ORD00068,KFC
+REV00098,Customer_98,The pasta was delightful. Delivery could be quicker.,3,ORD00098,Barbeque Nation
+REV00099,Customer_99,Horrible experience. Will not recommend.,5,ORD00030,Burger King
+REV00100,Customer_100,"The delivery was on time, but the packaging was poor.",1,ORD00051,Pizza Hut
+REV00101,Customer_101,The food was excellent and delivered on time.,5,ORD00035,McDonald's
+REV00102,Customer_102,"The delivery was on time, but the packaging was poor.",2,ORD00065,Burger King
+REV00103,Customer_103,The food was excellent and delivered on time.,3,ORD00036,Pizza Hut
+REV00104,Customer_104,The food was excellent and delivered on time.,5,ORD00027,Barbeque Nation
+REV00105,Customer_105,Not satisfied with the delivery time. Food was okay.,5,ORD00070,McDonald's
+REV00106,Customer_106,Good service but the food quality was average.,1,ORD00025,KFC
+REV00107,Customer_107,"The delivery was on time, but the packaging was poor.",3,ORD00095,McDonald's
+REV00108,Customer_108,Amazing biryani! Quick delivery and great taste.,4,ORD00027,Pizza Hut
+REV00109,Customer_109,The food was excellent and delivered on time.,3,ORD00005,Barbeque Nation
+REV00110,Customer_110,Loved the pizza! Will order again.,4,ORD00034,McDonald's
+REV00111,Customer_111,Terrible experience! Food was cold and delivery was late.,5,ORD00092,KFC
+REV00112,Customer_112,Good service but the food quality was average.,2,ORD00076,Pizza Hut
+REV00113,Customer_113,Good service but the food quality was average.,1,ORD00054,Domino's
+REV00114,Customer_114,"The delivery was on time, but the packaging was poor.",5,ORD00056,Domino's
+REV00115,Customer_115,Terrible experience! Food was cold and delivery was late.,5,ORD00015,Subway
+REV00116,Customer_116,Terrible experience! Food was cold and delivery was late.,4,ORD00042,Pizza Hut
+REV00117,Customer_117,Good service but the food quality was average.,5,ORD00097,Domino's
+REV00118,Customer_118,"The delivery was on time, but the packaging was poor.",4,ORD00053,KFC
+REV00119,Customer_119,Not satisfied with the delivery time. Food was okay.,3,ORD00044,Barbeque Nation
+REV00120,Customer_120,Exceptional service and great taste!,4,ORD00086,KFC
+REV00121,Customer_121,Terrible experience! Food was cold and delivery was late.,4,ORD00034,KFC
+REV00122,Customer_122,The food was excellent and delivered on time.,4,ORD00018,Subway
+REV00123,Customer_123,The food was excellent and delivered on time.,1,ORD00085,Subway
+REV00124,Customer_124,Amazing biryani! Quick delivery and great taste.,2,ORD00099,Barbeque Nation
+REV00125,Customer_125,Good service but the food quality was average.,1,ORD00071,Domino's
+REV00126,Customer_126,Loved the pizza! Will order again.,4,ORD00079,KFC
+REV00127,Customer_127,The food was excellent and delivered on time.,1,ORD00077,KFC
+REV00128,Customer_128,The pasta was delightful. Delivery could be quicker.,5,ORD00089,Pizza Hut
+REV00129,Customer_129,Terrible experience! Food was cold and delivery was late.,2,ORD00001,Burger King
+REV00130,Customer_130,Loved the pizza! Will order again.,2,ORD00093,Pizza Hut
+REV00131,Customer_131,Amazing biryani! Quick delivery and great taste.,5,ORD00083,Subway
+REV00132,Customer_132,Terrible experience! Food was cold and delivery was late.,3,ORD00038,McDonald's
+REV00133,Customer_133,Good service but the food quality was average.,5,ORD00061,Domino's
+REV00134,Customer_134,Exceptional service and great taste!,5,ORD00009,Domino's
+REV00135,Customer_135,"The delivery was on time, but the packaging was poor.",1,ORD00039,Subway
+REV00136,Customer_136,Good service but the food quality was average.,4,ORD00100,Pizza Hut
+REV00137,Customer_137,The food was excellent and delivered on time.,5,ORD00001,Domino's
+REV00138,Customer_138,Horrible experience. Will not recommend.,3,ORD00072,Pizza Hut
+REV00139,Customer_139,Loved the pizza! Will order again.,5,ORD00072,KFC
+REV00140,Customer_140,Loved the pizza! Will order again.,3,ORD00053,Subway
+REV00141,Customer_141,Amazing biryani! Quick delivery and great taste.,1,ORD00054,Domino's
+REV00142,Customer_142,Exceptional service and great taste!,3,ORD00066,KFC
+REV00143,Customer_143,"The delivery was on time, but the packaging was poor.",3,ORD00082,KFC
+REV00144,Customer_144,Good service but the food quality was average.,4,ORD00044,KFC
+REV00145,Customer_145,Loved the pizza! Will order again.,4,ORD00012,Burger King
+REV00146,Customer_146,"The delivery was on time, but the packaging was poor.",4,ORD00089,Domino's
+REV00147,Customer_147,Not satisfied with the delivery time. Food was okay.,5,ORD00059,KFC
+REV00148,Customer_148,Exceptional service and great taste!,4,ORD00048,Burger King
+REV00149,Customer_149,"The delivery was on time, but the packaging was poor.",2,ORD00038,KFC
+REV00150,Customer_150,Loved the pizza! Will order again.,3,ORD00024,Barbeque Nation
+REV00151,Customer_151,Horrible experience. Will not recommend.,4,ORD00074,Barbeque Nation
+REV00152,Customer_152,"The delivery was on time, but the packaging was poor.",5,ORD00070,Domino's
+REV00153,Customer_153,Not satisfied with the delivery time. Food was okay.,1,ORD00045,McDonald's
+REV00154,Customer_154,Terrible experience! Food was cold and delivery was late.,2,ORD00043,Barbeque Nation
+REV00155,Customer_155,"The delivery was on time, but the packaging was poor.",3,ORD00004,McDonald's
+REV00156,Customer_156,Amazing biryani! Quick delivery and great taste.,5,ORD00012,KFC
+REV00157,Customer_157,Exceptional service and great taste!,5,ORD00069,KFC
+REV00158,Customer_158,The food was excellent and delivered on time.,4,ORD00020,Burger King
+REV00159,Customer_159,Terrible experience! Food was cold and delivery was late.,5,ORD00042,Pizza Hut
+REV00160,Customer_160,Terrible experience! Food was cold and delivery was late.,2,ORD00014,McDonald's
+REV00161,Customer_161,Loved the pizza! Will order again.,4,ORD00015,Burger King
+REV00162,Customer_162,Horrible experience. Will not recommend.,1,ORD00075,KFC
+REV00163,Customer_163,Good service but the food quality was average.,3,ORD00078,Domino's
+REV00164,Customer_164,Not satisfied with the delivery time. Food was okay.,4,ORD00014,Pizza Hut
+REV00165,Customer_165,The food was excellent and delivered on time.,3,ORD00046,KFC
+REV00166,Customer_166,"The delivery was on time, but the packaging was poor.",2,ORD00095,McDonald's
+REV00167,Customer_167,Exceptional service and great taste!,5,ORD00087,Domino's
+REV00168,Customer_168,The food was excellent and delivered on time.,2,ORD00045,KFC
+REV00169,Customer_169,Exceptional service and great taste!,1,ORD00015,Subway
+REV00170,Customer_170,Exceptional service and great taste!,4,ORD00050,Subway
+REV00171,Customer_171,Loved the pizza! Will order again.,2,ORD00059,McDonald's
+REV00172,Customer_172,Good service but the food quality was average.,2,ORD00079,KFC
+REV00173,Customer_173,Terrible experience! Food was cold and delivery was late.,2,ORD00086,Domino's
+REV00174,Customer_174,Not satisfied with the delivery time. Food was okay.,3,ORD00071,Domino's
+REV00175,Customer_175,Loved the pizza! Will order again.,2,ORD00078,McDonald's
+REV00176,Customer_176,Loved the pizza! Will order again.,3,ORD00033,Subway
+REV00177,Customer_177,The pasta was delightful. Delivery could be quicker.,5,ORD00074,Subway
+REV00178,Customer_178,Terrible experience! Food was cold and delivery was late.,3,ORD00099,Burger King
+REV00179,Customer_179,The food was excellent and delivered on time.,1,ORD00019,Barbeque Nation
+REV00180,Customer_180,Amazing biryani! Quick delivery and great taste.,5,ORD00095,Burger King
+REV00181,Customer_181,Not satisfied with the delivery time. Food was okay.,1,ORD00001,Barbeque Nation
+REV00182,Customer_182,The food was excellent and delivered on time.,4,ORD00008,Barbeque Nation
+REV00183,Customer_183,Not satisfied with the delivery time. Food was okay.,3,ORD00013,Barbeque Nation
+REV00184,Customer_184,Exceptional service and great taste!,1,ORD00002,Pizza Hut
+REV00185,Customer_185,Terrible experience! Food was cold and delivery was late.,2,ORD00039,Pizza Hut
+REV00186,Customer_186,Not satisfied with the delivery time. Food was okay.,2,ORD00056,KFC
+REV00187,Customer_187,Horrible experience. Will not recommend.,5,ORD00031,Subway
+REV00188,Customer_188,Loved the pizza! Will order again.,4,ORD00026,Barbeque Nation
+REV00189,Customer_189,Amazing biryani! Quick delivery and great taste.,4,ORD00024,Pizza Hut
+REV00190,Customer_190,Exceptional service and great taste!,2,ORD00066,Domino's
+REV00191,Customer_191,The food was excellent and delivered on time.,5,ORD00045,Domino's
+REV00192,Customer_192,Terrible experience! Food was cold and delivery was late.,4,ORD00061,Burger King
+REV00193,Customer_193,Good service but the food quality was average.,2,ORD00089,Domino's
+REV00194,Customer_194,The pasta was delightful. Delivery could be quicker.,4,ORD00067,Pizza Hut
+REV00195,Customer_195,"The delivery was on time, but the packaging was poor.",3,ORD00071,Subway
+REV00196,Customer_196,Exceptional service and great taste!,1,ORD00099,Pizza Hut
+REV00197,Customer_197,Loved the pizza! Will order again.,3,ORD00047,Domino's
+REV00198,Customer_198,Loved the pizza! Will order again.,5,ORD00003,Burger King
+REV00199,Customer_199,Loved the pizza! Will order again.,2,ORD00087,Burger King
+REV00200,Customer_200,Exceptional service and great taste!,2,ORD00073,Barbeque Nation
+REV00201,Customer_201,Exceptional service and great taste!,4,ORD00098,Burger King
+REV00202,Customer_202,Exceptional service and great taste!,5,ORD00096,KFC
+REV00203,Customer_203,Exceptional service and great taste!,2,ORD00016,Pizza Hut
+REV00204,Customer_204,The food was excellent and delivered on time.,3,ORD00002,Burger King
+REV00205,Customer_205,Horrible experience. Will not recommend.,3,ORD00076,McDonald's
+REV00206,Customer_206,Amazing biryani! Quick delivery and great taste.,1,ORD00017,KFC
+REV00207,Customer_207,Amazing biryani! Quick delivery and great taste.,4,ORD00052,McDonald's
+REV00208,Customer_208,The food was excellent and delivered on time.,3,ORD00082,Burger King
+REV00209,Customer_209,The food was excellent and delivered on time.,1,ORD00036,KFC
+REV00210,Customer_210,Loved the pizza! Will order again.,1,ORD00005,Barbeque Nation
+REV00211,Customer_211,The food was excellent and delivered on time.,1,ORD00100,Subway
+REV00212,Customer_212,Amazing biryani! Quick delivery and great taste.,1,ORD00008,Domino's
+REV00213,Customer_213,Horrible experience. Will not recommend.,1,ORD00099,Subway
+REV00214,Customer_214,Loved the pizza! Will order again.,1,ORD00048,Burger King
+REV00215,Customer_215,The pasta was delightful. Delivery could be quicker.,3,ORD00010,McDonald's
+REV00216,Customer_216,Exceptional service and great taste!,5,ORD00004,Domino's
+REV00217,Customer_217,Exceptional service and great taste!,3,ORD00026,Barbeque Nation
+REV00218,Customer_218,The food was excellent and delivered on time.,4,ORD00087,Burger King
+REV00219,Customer_219,Good service but the food quality was average.,2,ORD00022,Pizza Hut
+REV00220,Customer_220,Not satisfied with the delivery time. Food was okay.,1,ORD00035,Domino's
+REV00221,Customer_221,"The delivery was on time, but the packaging was poor.",1,ORD00037,Domino's
+REV00222,Customer_222,Horrible experience. Will not recommend.,3,ORD00064,Burger King
+REV00223,Customer_223,Amazing biryani! Quick delivery and great taste.,5,ORD00060,Subway
+REV00224,Customer_224,Good service but the food quality was average.,5,ORD00001,Pizza Hut
+REV00225,Customer_225,The pasta was delightful. Delivery could be quicker.,2,ORD00065,Subway
+REV00226,Customer_226,Not satisfied with the delivery time. Food was okay.,4,ORD00064,McDonald's
+REV00227,Customer_227,Loved the pizza! Will order again.,3,ORD00060,Domino's
+REV00228,Customer_228,Not satisfied with the delivery time. Food was okay.,5,ORD00098,Burger King
+REV00229,Customer_229,Exceptional service and great taste!,5,ORD00008,Subway
+REV00230,Customer_230,Horrible experience. Will not recommend.,3,ORD00027,Subway
+REV00231,Customer_231,The pasta was delightful. Delivery could be quicker.,4,ORD00088,Burger King
+REV00232,Customer_232,The pasta was delightful. Delivery could be quicker.,3,ORD00080,Barbeque Nation
+REV00233,Customer_233,Amazing biryani! Quick delivery and great taste.,5,ORD00089,Subway
+REV00234,Customer_234,Exceptional service and great taste!,1,ORD00010,McDonald's
+REV00235,Customer_235,Horrible experience. Will not recommend.,5,ORD00034,McDonald's
+REV00236,Customer_236,"The delivery was on time, but the packaging was poor.",5,ORD00007,KFC
+REV00237,Customer_237,Loved the pizza! Will order again.,5,ORD00024,McDonald's
+REV00238,Customer_238,"The delivery was on time, but the packaging was poor.",4,ORD00096,Burger King
+REV00239,Customer_239,Horrible experience. Will not recommend.,4,ORD00014,Barbeque Nation
+REV00240,Customer_240,The pasta was delightful. Delivery could be quicker.,2,ORD00055,McDonald's
+REV00241,Customer_241,Not satisfied with the delivery time. Food was okay.,4,ORD00035,McDonald's
+REV00242,Customer_242,Good service but the food quality was average.,5,ORD00097,Domino's
+REV00243,Customer_243,Exceptional service and great taste!,2,ORD00027,Domino's
+REV00244,Customer_244,The pasta was delightful. Delivery could be quicker.,4,ORD00066,McDonald's
+REV00245,Customer_245,Not satisfied with the delivery time. Food was okay.,4,ORD00021,Subway
+REV00246,Customer_246,The pasta was delightful. Delivery could be quicker.,3,ORD00097,Subway
+REV00247,Customer_247,"The delivery was on time, but the packaging was poor.",4,ORD00031,Burger King
+REV00248,Customer_248,Exceptional service and great taste!,5,ORD00097,Subway
+REV00249,Customer_249,Exceptional service and great taste!,2,ORD00025,Domino's
+REV00250,Customer_250,The pasta was delightful. Delivery could be quicker.,4,ORD00085,KFC
+REV00251,Customer_251,Horrible experience. Will not recommend.,3,ORD00071,Barbeque Nation
+REV00252,Customer_252,The pasta was delightful. Delivery could be quicker.,1,ORD00088,Subway
+REV00253,Customer_253,Good service but the food quality was average.,3,ORD00048,KFC
+REV00254,Customer_254,The pasta was delightful. Delivery could be quicker.,3,ORD00006,Domino's
+REV00255,Customer_255,Amazing biryani! Quick delivery and great taste.,3,ORD00098,Pizza Hut
+REV00256,Customer_256,The pasta was delightful. Delivery could be quicker.,2,ORD00079,Barbeque Nation
+REV00257,Customer_257,Good service but the food quality was average.,3,ORD00096,Burger King
+REV00258,Customer_258,Good service but the food quality was average.,3,ORD00098,Barbeque Nation
+REV00259,Customer_259,The pasta was delightful. Delivery could be quicker.,4,ORD00026,KFC
+REV00260,Customer_260,Good service but the food quality was average.,3,ORD00055,KFC
+REV00261,Customer_261,Not satisfied with the delivery time. Food was okay.,2,ORD00041,Barbeque Nation
+REV00262,Customer_262,Good service but the food quality was average.,5,ORD00014,McDonald's
+REV00263,Customer_263,Horrible experience. Will not recommend.,1,ORD00026,Pizza Hut
+REV00264,Customer_264,Horrible experience. Will not recommend.,2,ORD00089,Subway
+REV00265,Customer_265,Horrible experience. Will not recommend.,4,ORD00098,KFC
+REV00266,Customer_266,Exceptional service and great taste!,1,ORD00003,Burger King
+REV00267,Customer_267,Good service but the food quality was average.,3,ORD00022,Subway
+REV00268,Customer_268,Terrible experience! Food was cold and delivery was late.,2,ORD00070,Domino's
+REV00269,Customer_269,Amazing biryani! Quick delivery and great taste.,3,ORD00003,Barbeque Nation
+REV00270,Customer_270,The pasta was delightful. Delivery could be quicker.,2,ORD00053,Domino's
+REV00271,Customer_271,The pasta was delightful. Delivery could be quicker.,2,ORD00007,Barbeque Nation
+REV00272,Customer_272,Loved the pizza! Will order again.,5,ORD00018,Barbeque Nation
+REV00273,Customer_273,Amazing biryani! Quick delivery and great taste.,1,ORD00002,Barbeque Nation
+REV00274,Customer_274,The pasta was delightful. Delivery could be quicker.,3,ORD00040,Barbeque Nation
+REV00275,Customer_275,Loved the pizza! Will order again.,2,ORD00089,Burger King
+REV00276,Customer_276,Exceptional service and great taste!,2,ORD00074,Barbeque Nation
+REV00277,Customer_277,Loved the pizza! Will order again.,1,ORD00067,Domino's
+REV00278,Customer_278,Terrible experience! Food was cold and delivery was late.,5,ORD00091,Subway
+REV00279,Customer_279,Good service but the food quality was average.,4,ORD00051,KFC
+REV00280,Customer_280,The food was excellent and delivered on time.,3,ORD00053,KFC
+REV00281,Customer_281,"The delivery was on time, but the packaging was poor.",1,ORD00053,Barbeque Nation
+REV00282,Customer_282,The pasta was delightful. Delivery could be quicker.,2,ORD00076,Burger King
+REV00283,Customer_283,The food was excellent and delivered on time.,5,ORD00012,KFC
+REV00284,Customer_284,Exceptional service and great taste!,1,ORD00037,Burger King
+REV00285,Customer_285,The pasta was delightful. Delivery could be quicker.,3,ORD00051,Domino's
+REV00286,Customer_286,"The delivery was on time, but the packaging was poor.",1,ORD00067,Burger King
+REV00287,Customer_287,Horrible experience. Will not recommend.,5,ORD00084,Burger King
+REV00288,Customer_288,Loved the pizza! Will order again.,5,ORD00022,Burger King
+REV00289,Customer_289,Horrible experience. Will not recommend.,1,ORD00038,Barbeque Nation
+REV00290,Customer_290,Terrible experience! Food was cold and delivery was late.,3,ORD00067,Domino's
+REV00291,Customer_291,Exceptional service and great taste!,4,ORD00092,McDonald's
+REV00292,Customer_292,The pasta was delightful. Delivery could be quicker.,1,ORD00065,Subway
+REV00293,Customer_293,Not satisfied with the delivery time. Food was okay.,5,ORD00076,Burger King
+REV00294,Customer_294,Terrible experience! Food was cold and delivery was late.,3,ORD00030,Pizza Hut
+REV00295,Customer_295,Amazing biryani! Quick delivery and great taste.,3,ORD00042,Subway
+REV00296,Customer_296,Loved the pizza! Will order again.,1,ORD00046,Barbeque Nation
+REV00297,Customer_297,The food was excellent and delivered on time.,1,ORD00047,Pizza Hut
+REV00298,Customer_298,Not satisfied with the delivery time. Food was okay.,5,ORD00070,Barbeque Nation
+REV00299,Customer_299,Terrible experience! Food was cold and delivery was late.,5,ORD00044,KFC
+REV00300,Customer_300,Terrible experience! Food was cold and delivery was late.,1,ORD00062,Subway
+REV00301,Customer_301,Loved the pizza! Will order again.,2,ORD00015,McDonald's
+REV00302,Customer_302,The pasta was delightful. Delivery could be quicker.,2,ORD00084,Domino's
+REV00303,Customer_303,Horrible experience. Will not recommend.,3,ORD00042,Subway
+REV00304,Customer_304,Not satisfied with the delivery time. Food was okay.,3,ORD00007,Domino's
+REV00305,Customer_305,The pasta was delightful. Delivery could be quicker.,3,ORD00056,Burger King
+REV00306,Customer_306,Exceptional service and great taste!,1,ORD00049,McDonald's
+REV00307,Customer_307,Terrible experience! Food was cold and delivery was late.,1,ORD00069,Burger King
+REV00308,Customer_308,The food was excellent and delivered on time.,5,ORD00020,Pizza Hut
+REV00309,Customer_309,Loved the pizza! Will order again.,2,ORD00078,Barbeque Nation
+REV00310,Customer_310,The pasta was delightful. Delivery could be quicker.,1,ORD00049,McDonald's
+REV00311,Customer_311,Loved the pizza! Will order again.,3,ORD00085,KFC
+REV00312,Customer_312,The food was excellent and delivered on time.,4,ORD00017,Domino's
+REV00313,Customer_313,Good service but the food quality was average.,3,ORD00065,Pizza Hut
+REV00314,Customer_314,Good service but the food quality was average.,3,ORD00053,Subway
+REV00315,Customer_315,The food was excellent and delivered on time.,3,ORD00038,Barbeque Nation
+REV00316,Customer_316,Loved the pizza! Will order again.,3,ORD00059,Burger King
+REV00317,Customer_317,Loved the pizza! Will order again.,2,ORD00097,KFC
+REV00318,Customer_318,Amazing biryani! Quick delivery and great taste.,1,ORD00014,Burger King
+REV00319,Customer_319,Terrible experience! Food was cold and delivery was late.,2,ORD00040,Domino's
+REV00320,Customer_320,Amazing biryani! Quick delivery and great taste.,5,ORD00086,KFC
+REV00321,Customer_321,The food was excellent and delivered on time.,3,ORD00030,McDonald's
+REV00322,Customer_322,Exceptional service and great taste!,5,ORD00074,McDonald's
+REV00323,Customer_323,The pasta was delightful. Delivery could be quicker.,2,ORD00032,Barbeque Nation
+REV00324,Customer_324,The food was excellent and delivered on time.,5,ORD00094,Subway
+REV00325,Customer_325,Loved the pizza! Will order again.,5,ORD00084,Burger King
+REV00326,Customer_326,Good service but the food quality was average.,1,ORD00087,McDonald's
+REV00327,Customer_327,The pasta was delightful. Delivery could be quicker.,3,ORD00052,Domino's
+REV00328,Customer_328,Good service but the food quality was average.,4,ORD00064,Pizza Hut
+REV00329,Customer_329,"The delivery was on time, but the packaging was poor.",4,ORD00074,KFC
+REV00330,Customer_330,Amazing biryani! Quick delivery and great taste.,1,ORD00094,Barbeque Nation
+REV00331,Customer_331,"The delivery was on time, but the packaging was poor.",2,ORD00083,Pizza Hut
+REV00332,Customer_332,Terrible experience! Food was cold and delivery was late.,1,ORD00046,Burger King
+REV00333,Customer_333,Good service but the food quality was average.,2,ORD00045,Barbeque Nation
+REV00334,Customer_334,Horrible experience. Will not recommend.,3,ORD00063,KFC
+REV00335,Customer_335,Exceptional service and great taste!,5,ORD00059,McDonald's
+REV00336,Customer_336,Exceptional service and great taste!,1,ORD00002,KFC
+REV00337,Customer_337,Not satisfied with the delivery time. Food was okay.,1,ORD00087,Burger King
+REV00338,Customer_338,Good service but the food quality was average.,5,ORD00028,Domino's
+REV00339,Customer_339,"The delivery was on time, but the packaging was poor.",3,ORD00059,Burger King
+REV00340,Customer_340,"The delivery was on time, but the packaging was poor.",2,ORD00035,McDonald's
+REV00341,Customer_341,Terrible experience! Food was cold and delivery was late.,3,ORD00055,Domino's
+REV00342,Customer_342,Not satisfied with the delivery time. Food was okay.,2,ORD00023,Subway
+REV00343,Customer_343,Exceptional service and great taste!,2,ORD00079,Subway
+REV00344,Customer_344,Exceptional service and great taste!,3,ORD00076,Subway
+REV00345,Customer_345,Good service but the food quality was average.,5,ORD00067,Pizza Hut
+REV00346,Customer_346,The pasta was delightful. Delivery could be quicker.,2,ORD00033,Barbeque Nation
+REV00347,Customer_347,Amazing biryani! Quick delivery and great taste.,5,ORD00068,Subway
+REV00348,Customer_348,Horrible experience. Will not recommend.,4,ORD00077,McDonald's
+REV00349,Customer_349,The pasta was delightful. Delivery could be quicker.,4,ORD00053,Pizza Hut
+REV00350,Customer_350,The food was excellent and delivered on time.,5,ORD00021,Burger King
+REV00351,Customer_351,Not satisfied with the delivery time. Food was okay.,4,ORD00001,Barbeque Nation
+REV00352,Customer_352,Loved the pizza! Will order again.,5,ORD00059,Pizza Hut
+REV00353,Customer_353,Horrible experience. Will not recommend.,5,ORD00078,Burger King
+REV00354,Customer_354,"The delivery was on time, but the packaging was poor.",2,ORD00023,Subway
+REV00355,Customer_355,Exceptional service and great taste!,5,ORD00085,Pizza Hut
+REV00356,Customer_356,Horrible experience. Will not recommend.,4,ORD00017,Domino's
+REV00357,Customer_357,The food was excellent and delivered on time.,5,ORD00094,Burger King
+REV00358,Customer_358,Horrible experience. Will not recommend.,1,ORD00095,KFC
+REV00359,Customer_359,The pasta was delightful. Delivery could be quicker.,3,ORD00069,Burger King
+REV00360,Customer_360,Amazing biryani! Quick delivery and great taste.,1,ORD00081,Subway
+REV00361,Customer_361,"The delivery was on time, but the packaging was poor.",1,ORD00071,McDonald's
+REV00362,Customer_362,The pasta was delightful. Delivery could be quicker.,5,ORD00043,Pizza Hut
+REV00363,Customer_363,"The delivery was on time, but the packaging was poor.",4,ORD00091,Barbeque Nation
+REV00364,Customer_364,The pasta was delightful. Delivery could be quicker.,2,ORD00064,Subway
+REV00365,Customer_365,The pasta was delightful. Delivery could be quicker.,1,ORD00083,McDonald's
+REV00366,Customer_366,"The delivery was on time, but the packaging was poor.",4,ORD00021,Burger King
+REV00367,Customer_367,The food was excellent and delivered on time.,1,ORD00092,Pizza Hut
+REV00368,Customer_368,Loved the pizza! Will order again.,5,ORD00063,Pizza Hut
+REV00369,Customer_369,Horrible experience. Will not recommend.,5,ORD00033,Domino's
+REV00370,Customer_370,The food was excellent and delivered on time.,1,ORD00067,KFC
+REV00371,Customer_371,Terrible experience! Food was cold and delivery was late.,1,ORD00047,KFC
+REV00372,Customer_372,Not satisfied with the delivery time. Food was okay.,1,ORD00019,Pizza Hut
+REV00373,Customer_373,Good service but the food quality was average.,3,ORD00017,KFC
+REV00374,Customer_374,Loved the pizza! Will order again.,2,ORD00026,McDonald's
+REV00375,Customer_375,Not satisfied with the delivery time. Food was okay.,4,ORD00056,Burger King
+REV00376,Customer_376,Good service but the food quality was average.,4,ORD00095,KFC
+REV00377,Customer_377,Amazing biryani! Quick delivery and great taste.,1,ORD00038,Pizza Hut
+REV00378,Customer_378,Loved the pizza! Will order again.,3,ORD00064,KFC
+REV00379,Customer_379,The pasta was delightful. Delivery could be quicker.,5,ORD00050,KFC
+REV00380,Customer_380,"The delivery was on time, but the packaging was poor.",4,ORD00095,KFC
+REV00381,Customer_381,Not satisfied with the delivery time. Food was okay.,1,ORD00047,Burger King
+REV00382,Customer_382,The pasta was delightful. Delivery could be quicker.,5,ORD00042,Pizza Hut
+REV00383,Customer_383,The pasta was delightful. Delivery could be quicker.,1,ORD00016,McDonald's
+REV00384,Customer_384,Amazing biryani! Quick delivery and great taste.,1,ORD00038,Barbeque Nation
+REV00385,Customer_385,The pasta was delightful. Delivery could be quicker.,2,ORD00035,Subway
+REV00386,Customer_386,Exceptional service and great taste!,3,ORD00020,KFC
+REV00387,Customer_387,Horrible experience. Will not recommend.,2,ORD00028,Burger King
+REV00388,Customer_388,Good service but the food quality was average.,2,ORD00017,Pizza Hut
+REV00389,Customer_389,The food was excellent and delivered on time.,3,ORD00083,KFC
+REV00390,Customer_390,The food was excellent and delivered on time.,2,ORD00099,Pizza Hut
+REV00391,Customer_391,Good service but the food quality was average.,1,ORD00045,Burger King
+REV00392,Customer_392,Good service but the food quality was average.,5,ORD00026,Pizza Hut
+REV00393,Customer_393,"The delivery was on time, but the packaging was poor.",3,ORD00034,Barbeque Nation
+REV00394,Customer_394,Not satisfied with the delivery time. Food was okay.,4,ORD00056,Burger King
+REV00395,Customer_395,Good service but the food quality was average.,4,ORD00073,Domino's
+REV00396,Customer_396,Horrible experience. Will not recommend.,4,ORD00047,Burger King
+REV00397,Customer_397,Loved the pizza! Will order again.,1,ORD00045,Pizza Hut
+REV00398,Customer_398,Good service but the food quality was average.,3,ORD00030,McDonald's
+REV00399,Customer_399,The food was excellent and delivered on time.,5,ORD00093,KFC
+REV00400,Customer_400,Not satisfied with the delivery time. Food was okay.,2,ORD00075,Barbeque Nation
+REV00401,Customer_401,Loved the pizza! Will order again.,5,ORD00003,Pizza Hut
+REV00402,Customer_402,Amazing biryani! Quick delivery and great taste.,2,ORD00076,McDonald's
+REV00403,Customer_403,Not satisfied with the delivery time. Food was okay.,1,ORD00091,KFC
+REV00404,Customer_404,Amazing biryani! Quick delivery and great taste.,5,ORD00043,Pizza Hut
+REV00405,Customer_405,Horrible experience. Will not recommend.,3,ORD00053,Burger King
+REV00406,Customer_406,"The delivery was on time, but the packaging was poor.",2,ORD00017,Barbeque Nation
+REV00407,Customer_407,The food was excellent and delivered on time.,2,ORD00087,Burger King
+REV00408,Customer_408,Amazing biryani! Quick delivery and great taste.,3,ORD00036,Barbeque Nation
+REV00409,Customer_409,The pasta was delightful. Delivery could be quicker.,1,ORD00036,Subway
+REV00410,Customer_410,Loved the pizza! Will order again.,1,ORD00049,Burger King
+REV00411,Customer_411,Exceptional service and great taste!,1,ORD00033,Barbeque Nation
+REV00412,Customer_412,Exceptional service and great taste!,1,ORD00094,Barbeque Nation
+REV00413,Customer_413,The pasta was delightful. Delivery could be quicker.,3,ORD00043,Domino's
+REV00414,Customer_414,Loved the pizza! Will order again.,3,ORD00070,McDonald's
+REV00415,Customer_415,Exceptional service and great taste!,2,ORD00072,Burger King
+REV00416,Customer_416,Horrible experience. Will not recommend.,5,ORD00031,Pizza Hut
+REV00417,Customer_417,Terrible experience! Food was cold and delivery was late.,3,ORD00007,Barbeque Nation
+REV00418,Customer_418,Not satisfied with the delivery time. Food was okay.,4,ORD00047,Domino's
+REV00419,Customer_419,Exceptional service and great taste!,1,ORD00076,KFC
+REV00420,Customer_420,The pasta was delightful. Delivery could be quicker.,1,ORD00018,Burger King
+REV00421,Customer_421,Good service but the food quality was average.,5,ORD00036,McDonald's
+REV00422,Customer_422,Exceptional service and great taste!,1,ORD00002,Domino's
+REV00423,Customer_423,Horrible experience. Will not recommend.,4,ORD00083,Barbeque Nation
+REV00424,Customer_424,The pasta was delightful. Delivery could be quicker.,2,ORD00031,McDonald's
+REV00425,Customer_425,Loved the pizza! Will order again.,4,ORD00085,KFC
+REV00426,Customer_426,Horrible experience. Will not recommend.,2,ORD00014,McDonald's
+REV00427,Customer_427,"The delivery was on time, but the packaging was poor.",3,ORD00090,Barbeque Nation
+REV00428,Customer_428,Exceptional service and great taste!,2,ORD00037,KFC
+REV00429,Customer_429,"The delivery was on time, but the packaging was poor.",2,ORD00006,KFC
+REV00430,Customer_430,Terrible experience! Food was cold and delivery was late.,4,ORD00001,Pizza Hut
+REV00431,Customer_431,Horrible experience. Will not recommend.,5,ORD00076,Domino's
+REV00432,Customer_432,Not satisfied with the delivery time. Food was okay.,4,ORD00007,Burger King
+REV00433,Customer_433,Terrible experience! Food was cold and delivery was late.,4,ORD00062,KFC
+REV00434,Customer_434,Amazing biryani! Quick delivery and great taste.,2,ORD00090,Barbeque Nation
+REV00435,Customer_435,Amazing biryani! Quick delivery and great taste.,3,ORD00030,Barbeque Nation
+REV00436,Customer_436,The pasta was delightful. Delivery could be quicker.,4,ORD00058,Domino's
+REV00437,Customer_437,Amazing biryani! Quick delivery and great taste.,3,ORD00040,McDonald's
+REV00438,Customer_438,Not satisfied with the delivery time. Food was okay.,2,ORD00095,Barbeque Nation
+REV00439,Customer_439,Horrible experience. Will not recommend.,3,ORD00018,KFC
+REV00440,Customer_440,Good service but the food quality was average.,2,ORD00091,Barbeque Nation
+REV00441,Customer_441,Amazing biryani! Quick delivery and great taste.,5,ORD00002,Domino's
+REV00442,Customer_442,Amazing biryani! Quick delivery and great taste.,3,ORD00053,KFC
+REV00443,Customer_443,Loved the pizza! Will order again.,2,ORD00058,Burger King
+REV00444,Customer_444,Exceptional service and great taste!,2,ORD00042,Burger King
+REV00445,Customer_445,Not satisfied with the delivery time. Food was okay.,3,ORD00008,Burger King
+REV00446,Customer_446,Loved the pizza! Will order again.,1,ORD00081,Domino's
+REV00447,Customer_447,Terrible experience! Food was cold and delivery was late.,4,ORD00093,Subway
+REV00448,Customer_448,Terrible experience! Food was cold and delivery was late.,1,ORD00024,Domino's
+REV00449,Customer_449,Good service but the food quality was average.,1,ORD00077,Domino's
+REV00450,Customer_450,"The delivery was on time, but the packaging was poor.",4,ORD00027,KFC
+REV00451,Customer_451,The pasta was delightful. Delivery could be quicker.,1,ORD00057,Subway
+REV00452,Customer_452,Good service but the food quality was average.,5,ORD00081,Pizza Hut
+REV00453,Customer_453,Good service but the food quality was average.,2,ORD00053,Pizza Hut
+REV00454,Customer_454,"The delivery was on time, but the packaging was poor.",5,ORD00023,McDonald's
+REV00455,Customer_455,Good service but the food quality was average.,2,ORD00068,Burger King
+REV00456,Customer_456,The food was excellent and delivered on time.,1,ORD00054,Subway
+REV00457,Customer_457,Good service but the food quality was average.,5,ORD00097,Pizza Hut
+REV00458,Customer_458,Good service but the food quality was average.,1,ORD00033,McDonald's
+REV00459,Customer_459,Loved the pizza! Will order again.,5,ORD00080,Burger King
+REV00460,Customer_460,Horrible experience. Will not recommend.,4,ORD00074,Barbeque Nation
+REV00461,Customer_461,Amazing biryani! Quick delivery and great taste.,5,ORD00049,Subway
+REV00462,Customer_462,Exceptional service and great taste!,5,ORD00052,McDonald's
+REV00463,Customer_463,The food was excellent and delivered on time.,4,ORD00044,McDonald's
+REV00464,Customer_464,"The delivery was on time, but the packaging was poor.",1,ORD00003,Burger King
+REV00465,Customer_465,Good service but the food quality was average.,5,ORD00026,Barbeque Nation
+REV00466,Customer_466,The pasta was delightful. Delivery could be quicker.,4,ORD00095,Barbeque Nation
+REV00467,Customer_467,The pasta was delightful. Delivery could be quicker.,4,ORD00035,Domino's
+REV00468,Customer_468,The food was excellent and delivered on time.,5,ORD00098,Subway
+REV00469,Customer_469,The pasta was delightful. Delivery could be quicker.,4,ORD00091,Domino's
+REV00470,Customer_470,Good service but the food quality was average.,3,ORD00015,Burger King
+REV00471,Customer_471,The food was excellent and delivered on time.,5,ORD00081,Burger King
+REV00472,Customer_472,Good service but the food quality was average.,4,ORD00025,Burger King
+REV00473,Customer_473,"The delivery was on time, but the packaging was poor.",1,ORD00033,KFC
+REV00474,Customer_474,The pasta was delightful. Delivery could be quicker.,3,ORD00012,Barbeque Nation
+REV00475,Customer_475,Horrible experience. Will not recommend.,4,ORD00087,Subway
+REV00476,Customer_476,The pasta was delightful. Delivery could be quicker.,3,ORD00085,Barbeque Nation
+REV00477,Customer_477,The food was excellent and delivered on time.,5,ORD00065,Pizza Hut
+REV00478,Customer_478,Horrible experience. Will not recommend.,2,ORD00039,KFC
+REV00479,Customer_479,"The delivery was on time, but the packaging was poor.",2,ORD00006,Domino's
+REV00480,Customer_480,The pasta was delightful. Delivery could be quicker.,3,ORD00063,Subway
+REV00481,Customer_481,Horrible experience. Will not recommend.,1,ORD00079,Domino's
+REV00482,Customer_482,Amazing biryani! Quick delivery and great taste.,5,ORD00090,KFC
+REV00483,Customer_483,Terrible experience! Food was cold and delivery was late.,3,ORD00076,Pizza Hut
+REV00484,Customer_484,"The delivery was on time, but the packaging was poor.",4,ORD00054,KFC
+REV00485,Customer_485,"The delivery was on time, but the packaging was poor.",2,ORD00009,Subway
+REV00486,Customer_486,Good service but the food quality was average.,5,ORD00039,KFC
+REV00487,Customer_487,The pasta was delightful. Delivery could be quicker.,4,ORD00052,Barbeque Nation
+REV00488,Customer_488,Loved the pizza! Will order again.,1,ORD00007,KFC
+REV00489,Customer_489,Good service but the food quality was average.,1,ORD00027,Subway
+REV00490,Customer_490,The food was excellent and delivered on time.,5,ORD00017,Domino's
+REV00491,Customer_491,Exceptional service and great taste!,2,ORD00059,KFC
+REV00492,Customer_492,The pasta was delightful. Delivery could be quicker.,4,ORD00046,Subway
+REV00493,Customer_493,Terrible experience! Food was cold and delivery was late.,3,ORD00092,Burger King
+REV00494,Customer_494,Loved the pizza! Will order again.,1,ORD00053,Pizza Hut
+REV00495,Customer_495,"The delivery was on time, but the packaging was poor.",4,ORD00024,McDonald's
+REV00496,Customer_496,Terrible experience! Food was cold and delivery was late.,4,ORD00072,Barbeque Nation
+REV00497,Customer_497,"The delivery was on time, but the packaging was poor.",2,ORD00049,Burger King
+REV00498,Customer_498,The food was excellent and delivered on time.,1,ORD00047,Domino's
+REV00499,Customer_499,Good service but the food quality was average.,1,ORD00034,Burger King
+REV00500,Customer_500,Loved the pizza! Will order again.,5,ORD00094,KFC
+REV00501,Customer_501,Terrible experience! Food was cold and delivery was late.,2,ORD00006,Pizza Hut
+REV00502,Customer_502,Terrible experience! Food was cold and delivery was late.,3,ORD00062,Pizza Hut
+REV00503,Customer_503,Loved the pizza! Will order again.,3,ORD00052,Domino's
+REV00504,Customer_504,Horrible experience. Will not recommend.,4,ORD00085,Burger King
+REV00505,Customer_505,The pasta was delightful. Delivery could be quicker.,5,ORD00068,McDonald's
+REV00506,Customer_506,Good service but the food quality was average.,3,ORD00062,KFC
+REV00507,Customer_507,Good service but the food quality was average.,3,ORD00098,KFC
+REV00508,Customer_508,The pasta was delightful. Delivery could be quicker.,5,ORD00006,Barbeque Nation
+REV00509,Customer_509,Exceptional service and great taste!,5,ORD00082,Burger King
+REV00510,Customer_510,Amazing biryani! Quick delivery and great taste.,4,ORD00099,KFC
+REV00511,Customer_511,The pasta was delightful. Delivery could be quicker.,1,ORD00074,McDonald's
+REV00512,Customer_512,The pasta was delightful. Delivery could be quicker.,2,ORD00090,Subway
+REV00513,Customer_513,Horrible experience. Will not recommend.,1,ORD00069,Burger King
+REV00514,Customer_514,The pasta was delightful. Delivery could be quicker.,2,ORD00089,McDonald's
+REV00515,Customer_515,Exceptional service and great taste!,2,ORD00049,Burger King
+REV00516,Customer_516,The food was excellent and delivered on time.,1,ORD00046,Subway
+REV00517,Customer_517,"The delivery was on time, but the packaging was poor.",2,ORD00082,Subway
+REV00518,Customer_518,"The delivery was on time, but the packaging was poor.",4,ORD00070,KFC
+REV00519,Customer_519,Horrible experience. Will not recommend.,1,ORD00027,Pizza Hut
+REV00520,Customer_520,The pasta was delightful. Delivery could be quicker.,1,ORD00080,KFC
+REV00521,Customer_521,Good service but the food quality was average.,2,ORD00007,McDonald's
+REV00522,Customer_522,Amazing biryani! Quick delivery and great taste.,1,ORD00003,McDonald's
+REV00523,Customer_523,Amazing biryani! Quick delivery and great taste.,4,ORD00051,Pizza Hut
+REV00524,Customer_524,Good service but the food quality was average.,3,ORD00068,Barbeque Nation
+REV00525,Customer_525,Exceptional service and great taste!,2,ORD00031,Pizza Hut
+REV00526,Customer_526,The food was excellent and delivered on time.,3,ORD00044,Domino's
+REV00527,Customer_527,Amazing biryani! Quick delivery and great taste.,4,ORD00080,Subway
+REV00528,Customer_528,Exceptional service and great taste!,3,ORD00044,Pizza Hut
+REV00529,Customer_529,Not satisfied with the delivery time. Food was okay.,5,ORD00031,Burger King
+REV00530,Customer_530,Not satisfied with the delivery time. Food was okay.,3,ORD00063,Barbeque Nation
+REV00531,Customer_531,The pasta was delightful. Delivery could be quicker.,5,ORD00091,KFC
+REV00532,Customer_532,Horrible experience. Will not recommend.,1,ORD00074,Pizza Hut
+REV00533,Customer_533,Horrible experience. Will not recommend.,5,ORD00081,Subway
+REV00534,Customer_534,Exceptional service and great taste!,2,ORD00036,Domino's
+REV00535,Customer_535,Terrible experience! Food was cold and delivery was late.,4,ORD00061,Barbeque Nation
+REV00536,Customer_536,Loved the pizza! Will order again.,2,ORD00052,Subway
+REV00537,Customer_537,Exceptional service and great taste!,3,ORD00024,Burger King
+REV00538,Customer_538,Amazing biryani! Quick delivery and great taste.,4,ORD00074,Pizza Hut
+REV00539,Customer_539,"The delivery was on time, but the packaging was poor.",4,ORD00063,KFC
+REV00540,Customer_540,Good service but the food quality was average.,3,ORD00051,Pizza Hut
+REV00541,Customer_541,"The delivery was on time, but the packaging was poor.",3,ORD00046,Subway
+REV00542,Customer_542,Good service but the food quality was average.,3,ORD00032,Barbeque Nation
+REV00543,Customer_543,Good service but the food quality was average.,1,ORD00055,McDonald's
+REV00544,Customer_544,Not satisfied with the delivery time. Food was okay.,1,ORD00100,Pizza Hut
+REV00545,Customer_545,Exceptional service and great taste!,1,ORD00037,KFC
+REV00546,Customer_546,Loved the pizza! Will order again.,4,ORD00071,Subway
+REV00547,Customer_547,Not satisfied with the delivery time. Food was okay.,5,ORD00065,McDonald's
+REV00548,Customer_548,Terrible experience! Food was cold and delivery was late.,1,ORD00038,KFC
+REV00549,Customer_549,Amazing biryani! Quick delivery and great taste.,2,ORD00058,KFC
+REV00550,Customer_550,The pasta was delightful. Delivery could be quicker.,1,ORD00031,Domino's
+REV00551,Customer_551,"The delivery was on time, but the packaging was poor.",5,ORD00069,McDonald's
+REV00552,Customer_552,Good service but the food quality was average.,2,ORD00024,McDonald's
+REV00553,Customer_553,Loved the pizza! Will order again.,5,ORD00041,Barbeque Nation
+REV00554,Customer_554,Horrible experience. Will not recommend.,3,ORD00071,Pizza Hut
+REV00555,Customer_555,Amazing biryani! Quick delivery and great taste.,1,ORD00094,Burger King
+REV00556,Customer_556,Exceptional service and great taste!,3,ORD00075,KFC
+REV00557,Customer_557,Loved the pizza! Will order again.,2,ORD00076,Burger King
+REV00558,Customer_558,Terrible experience! Food was cold and delivery was late.,1,ORD00015,Barbeque Nation
+REV00559,Customer_559,Not satisfied with the delivery time. Food was okay.,4,ORD00048,KFC
+REV00560,Customer_560,"The delivery was on time, but the packaging was poor.",2,ORD00095,Barbeque Nation
+REV00561,Customer_561,Terrible experience! Food was cold and delivery was late.,4,ORD00043,McDonald's
+REV00562,Customer_562,The food was excellent and delivered on time.,5,ORD00010,KFC
+REV00563,Customer_563,Amazing biryani! Quick delivery and great taste.,3,ORD00013,Burger King
+REV00564,Customer_564,Not satisfied with the delivery time. Food was okay.,5,ORD00054,Burger King
+REV00565,Customer_565,"The delivery was on time, but the packaging was poor.",1,ORD00015,Barbeque Nation
+REV00566,Customer_566,Terrible experience! Food was cold and delivery was late.,3,ORD00073,McDonald's
+REV00567,Customer_567,The food was excellent and delivered on time.,4,ORD00058,Subway
+REV00568,Customer_568,Amazing biryani! Quick delivery and great taste.,2,ORD00034,Barbeque Nation
+REV00569,Customer_569,Horrible experience. Will not recommend.,3,ORD00076,McDonald's
+REV00570,Customer_570,Amazing biryani! Quick delivery and great taste.,4,ORD00040,Domino's
+REV00571,Customer_571,Terrible experience! Food was cold and delivery was late.,1,ORD00004,Domino's
+REV00572,Customer_572,Exceptional service and great taste!,2,ORD00045,Domino's
+REV00573,Customer_573,The pasta was delightful. Delivery could be quicker.,2,ORD00047,Subway
+REV00574,Customer_574,Amazing biryani! Quick delivery and great taste.,1,ORD00099,KFC
+REV00575,Customer_575,Good service but the food quality was average.,2,ORD00009,Subway
+REV00576,Customer_576,Amazing biryani! Quick delivery and great taste.,1,ORD00015,McDonald's
+REV00577,Customer_577,Horrible experience. Will not recommend.,5,ORD00091,Barbeque Nation
+REV00578,Customer_578,Not satisfied with the delivery time. Food was okay.,4,ORD00039,McDonald's
+REV00579,Customer_579,The pasta was delightful. Delivery could be quicker.,4,ORD00081,KFC
+REV00580,Customer_580,Loved the pizza! Will order again.,5,ORD00014,Subway
+REV00581,Customer_581,Loved the pizza! Will order again.,5,ORD00037,Domino's
+REV00582,Customer_582,Loved the pizza! Will order again.,4,ORD00068,Burger King
+REV00583,Customer_583,"The delivery was on time, but the packaging was poor.",3,ORD00015,Subway
+REV00584,Customer_584,Horrible experience. Will not recommend.,4,ORD00011,Domino's
+REV00585,Customer_585,Terrible experience! Food was cold and delivery was late.,5,ORD00099,Subway
+REV00586,Customer_586,Not satisfied with the delivery time. Food was okay.,3,ORD00008,Domino's
+REV00587,Customer_587,Horrible experience. Will not recommend.,3,ORD00028,KFC
+REV00588,Customer_588,Exceptional service and great taste!,5,ORD00070,Burger King
+REV00589,Customer_589,Horrible experience. Will not recommend.,5,ORD00099,Subway
+REV00590,Customer_590,Horrible experience. Will not recommend.,2,ORD00090,Domino's
+REV00591,Customer_591,Not satisfied with the delivery time. Food was okay.,5,ORD00014,McDonald's
+REV00592,Customer_592,Loved the pizza! Will order again.,1,ORD00041,Burger King
+REV00593,Customer_593,Not satisfied with the delivery time. Food was okay.,3,ORD00098,Pizza Hut
+REV00594,Customer_594,Loved the pizza! Will order again.,2,ORD00099,McDonald's
+REV00595,Customer_595,Terrible experience! Food was cold and delivery was late.,4,ORD00039,Burger King
+REV00596,Customer_596,"The delivery was on time, but the packaging was poor.",4,ORD00058,Domino's
+REV00597,Customer_597,Loved the pizza! Will order again.,2,ORD00067,Burger King
+REV00598,Customer_598,Terrible experience! Food was cold and delivery was late.,2,ORD00047,McDonald's
+REV00599,Customer_599,The food was excellent and delivered on time.,1,ORD00042,Burger King
+REV00600,Customer_600,Horrible experience. Will not recommend.,4,ORD00038,KFC
+REV00601,Customer_601,Horrible experience. Will not recommend.,2,ORD00070,KFC
+REV00602,Customer_602,"The delivery was on time, but the packaging was poor.",5,ORD00021,Subway
+REV00603,Customer_603,Terrible experience! Food was cold and delivery was late.,4,ORD00061,Barbeque Nation
+REV00604,Customer_604,"The delivery was on time, but the packaging was poor.",1,ORD00001,Domino's
+REV00605,Customer_605,Terrible experience! Food was cold and delivery was late.,1,ORD00071,Domino's
+REV00606,Customer_606,Not satisfied with the delivery time. Food was okay.,1,ORD00018,Barbeque Nation
+REV00607,Customer_607,The pasta was delightful. Delivery could be quicker.,1,ORD00087,Domino's
+REV00608,Customer_608,The food was excellent and delivered on time.,5,ORD00032,Barbeque Nation
+REV00609,Customer_609,Not satisfied with the delivery time. Food was okay.,5,ORD00065,Pizza Hut
+REV00610,Customer_610,Good service but the food quality was average.,4,ORD00004,McDonald's
+REV00611,Customer_611,Terrible experience! Food was cold and delivery was late.,3,ORD00004,Barbeque Nation
+REV00612,Customer_612,Amazing biryani! Quick delivery and great taste.,3,ORD00021,Barbeque Nation
+REV00613,Customer_613,Amazing biryani! Quick delivery and great taste.,4,ORD00087,Subway
+REV00614,Customer_614,The food was excellent and delivered on time.,1,ORD00041,Burger King
+REV00615,Customer_615,"The delivery was on time, but the packaging was poor.",4,ORD00070,McDonald's
+REV00616,Customer_616,Loved the pizza! Will order again.,4,ORD00098,Barbeque Nation
+REV00617,Customer_617,Exceptional service and great taste!,5,ORD00017,Barbeque Nation
+REV00618,Customer_618,Terrible experience! Food was cold and delivery was late.,5,ORD00064,Domino's
+REV00619,Customer_619,Loved the pizza! Will order again.,4,ORD00041,KFC
+REV00620,Customer_620,Loved the pizza! Will order again.,1,ORD00014,Pizza Hut
+REV00621,Customer_621,"The delivery was on time, but the packaging was poor.",1,ORD00038,Domino's
+REV00622,Customer_622,Good service but the food quality was average.,4,ORD00015,Domino's
+REV00623,Customer_623,The pasta was delightful. Delivery could be quicker.,3,ORD00063,Subway
+REV00624,Customer_624,Terrible experience! Food was cold and delivery was late.,5,ORD00011,Domino's
+REV00625,Customer_625,Exceptional service and great taste!,4,ORD00094,KFC
+REV00626,Customer_626,Loved the pizza! Will order again.,1,ORD00075,KFC
+REV00627,Customer_627,Not satisfied with the delivery time. Food was okay.,2,ORD00058,Subway
+REV00628,Customer_628,Good service but the food quality was average.,3,ORD00073,Burger King
+REV00629,Customer_629,Not satisfied with the delivery time. Food was okay.,2,ORD00058,Pizza Hut
+REV00630,Customer_630,Not satisfied with the delivery time. Food was okay.,5,ORD00068,McDonald's
+REV00631,Customer_631,The food was excellent and delivered on time.,2,ORD00051,McDonald's
+REV00632,Customer_632,Horrible experience. Will not recommend.,1,ORD00084,Subway
+REV00633,Customer_633,Loved the pizza! Will order again.,3,ORD00016,KFC
+REV00634,Customer_634,"The delivery was on time, but the packaging was poor.",2,ORD00100,Subway
+REV00635,Customer_635,Terrible experience! Food was cold and delivery was late.,2,ORD00089,Subway
+REV00636,Customer_636,"The delivery was on time, but the packaging was poor.",1,ORD00020,KFC
+REV00637,Customer_637,Amazing biryani! Quick delivery and great taste.,4,ORD00086,McDonald's
+REV00638,Customer_638,Terrible experience! Food was cold and delivery was late.,2,ORD00031,McDonald's
+REV00639,Customer_639,Amazing biryani! Quick delivery and great taste.,5,ORD00087,Burger King
+REV00640,Customer_640,Loved the pizza! Will order again.,4,ORD00041,Barbeque Nation
+REV00641,Customer_641,Not satisfied with the delivery time. Food was okay.,1,ORD00018,Pizza Hut
+REV00642,Customer_642,Exceptional service and great taste!,4,ORD00091,Pizza Hut
+REV00643,Customer_643,The food was excellent and delivered on time.,4,ORD00069,Burger King
+REV00644,Customer_644,Not satisfied with the delivery time. Food was okay.,1,ORD00036,Barbeque Nation
+REV00645,Customer_645,Loved the pizza! Will order again.,2,ORD00070,Pizza Hut
+REV00646,Customer_646,Good service but the food quality was average.,5,ORD00053,Barbeque Nation
+REV00647,Customer_647,The pasta was delightful. Delivery could be quicker.,5,ORD00094,Barbeque Nation
+REV00648,Customer_648,"The delivery was on time, but the packaging was poor.",5,ORD00070,Burger King
+REV00649,Customer_649,Terrible experience! Food was cold and delivery was late.,1,ORD00041,Domino's
+REV00650,Customer_650,The pasta was delightful. Delivery could be quicker.,2,ORD00066,Domino's
+REV00651,Customer_651,Amazing biryani! Quick delivery and great taste.,4,ORD00081,KFC
+REV00652,Customer_652,Loved the pizza! Will order again.,4,ORD00042,Subway
+REV00653,Customer_653,Exceptional service and great taste!,4,ORD00028,Burger King
+REV00654,Customer_654,The food was excellent and delivered on time.,4,ORD00066,Pizza Hut
+REV00655,Customer_655,Amazing biryani! Quick delivery and great taste.,3,ORD00006,Barbeque Nation
+REV00656,Customer_656,Loved the pizza! Will order again.,4,ORD00088,Burger King
+REV00657,Customer_657,Good service but the food quality was average.,3,ORD00076,Subway
+REV00658,Customer_658,Loved the pizza! Will order again.,5,ORD00005,McDonald's
+REV00659,Customer_659,Loved the pizza! Will order again.,3,ORD00020,Domino's
+REV00660,Customer_660,Horrible experience. Will not recommend.,2,ORD00018,Domino's
+REV00661,Customer_661,Loved the pizza! Will order again.,3,ORD00011,Pizza Hut
+REV00662,Customer_662,The pasta was delightful. Delivery could be quicker.,3,ORD00094,Pizza Hut
+REV00663,Customer_663,The food was excellent and delivered on time.,5,ORD00015,Domino's
+REV00664,Customer_664,"The delivery was on time, but the packaging was poor.",5,ORD00089,Domino's
+REV00665,Customer_665,Terrible experience! Food was cold and delivery was late.,5,ORD00074,Burger King
+REV00666,Customer_666,Loved the pizza! Will order again.,5,ORD00065,Barbeque Nation
+REV00667,Customer_667,Horrible experience. Will not recommend.,1,ORD00032,KFC
+REV00668,Customer_668,Terrible experience! Food was cold and delivery was late.,3,ORD00074,Domino's
+REV00669,Customer_669,Good service but the food quality was average.,1,ORD00098,Burger King
+REV00670,Customer_670,Horrible experience. Will not recommend.,3,ORD00039,Burger King
+REV00671,Customer_671,Amazing biryani! Quick delivery and great taste.,1,ORD00056,Domino's
+REV00672,Customer_672,The food was excellent and delivered on time.,2,ORD00044,KFC
+REV00673,Customer_673,Terrible experience! Food was cold and delivery was late.,1,ORD00050,Domino's
+REV00674,Customer_674,Exceptional service and great taste!,4,ORD00042,KFC
+REV00675,Customer_675,Horrible experience. Will not recommend.,1,ORD00090,McDonald's
+REV00676,Customer_676,Horrible experience. Will not recommend.,4,ORD00051,McDonald's
+REV00677,Customer_677,Exceptional service and great taste!,5,ORD00069,Burger King
+REV00678,Customer_678,The pasta was delightful. Delivery could be quicker.,5,ORD00011,McDonald's
+REV00679,Customer_679,Not satisfied with the delivery time. Food was okay.,1,ORD00048,Subway
+REV00680,Customer_680,Loved the pizza! Will order again.,1,ORD00096,Domino's
+REV00681,Customer_681,The food was excellent and delivered on time.,3,ORD00046,Pizza Hut
+REV00682,Customer_682,Loved the pizza! Will order again.,2,ORD00012,Subway
+REV00683,Customer_683,Exceptional service and great taste!,3,ORD00034,Barbeque Nation
+REV00684,Customer_684,Loved the pizza! Will order again.,3,ORD00089,KFC
+REV00685,Customer_685,Terrible experience! Food was cold and delivery was late.,1,ORD00045,Burger King
+REV00686,Customer_686,Horrible experience. Will not recommend.,2,ORD00077,Pizza Hut
+REV00687,Customer_687,"The delivery was on time, but the packaging was poor.",2,ORD00051,Barbeque Nation
+REV00688,Customer_688,Terrible experience! Food was cold and delivery was late.,4,ORD00037,Burger King
+REV00689,Customer_689,The food was excellent and delivered on time.,2,ORD00010,Pizza Hut
+REV00690,Customer_690,"The delivery was on time, but the packaging was poor.",5,ORD00002,McDonald's
+REV00691,Customer_691,The food was excellent and delivered on time.,3,ORD00081,Burger King
+REV00692,Customer_692,Amazing biryani! Quick delivery and great taste.,3,ORD00023,Burger King
+REV00693,Customer_693,Loved the pizza! Will order again.,2,ORD00076,Burger King
+REV00694,Customer_694,Not satisfied with the delivery time. Food was okay.,2,ORD00001,Domino's
+REV00695,Customer_695,The food was excellent and delivered on time.,3,ORD00090,Burger King
+REV00696,Customer_696,Amazing biryani! Quick delivery and great taste.,5,ORD00007,McDonald's
+REV00697,Customer_697,Horrible experience. Will not recommend.,2,ORD00058,Barbeque Nation
+REV00698,Customer_698,"The delivery was on time, but the packaging was poor.",5,ORD00021,Domino's
+REV00699,Customer_699,The food was excellent and delivered on time.,2,ORD00096,Domino's
+REV00700,Customer_700,Loved the pizza! Will order again.,2,ORD00040,Barbeque Nation
+REV00701,Customer_701,Terrible experience! Food was cold and delivery was late.,4,ORD00081,Burger King
+REV00702,Customer_702,Amazing biryani! Quick delivery and great taste.,4,ORD00060,Burger King
+REV00703,Customer_703,The pasta was delightful. Delivery could be quicker.,5,ORD00013,KFC
+REV00704,Customer_704,Terrible experience! Food was cold and delivery was late.,4,ORD00033,Pizza Hut
+REV00705,Customer_705,Terrible experience! Food was cold and delivery was late.,2,ORD00074,Pizza Hut
+REV00706,Customer_706,Terrible experience! Food was cold and delivery was late.,5,ORD00006,Pizza Hut
+REV00707,Customer_707,"The delivery was on time, but the packaging was poor.",5,ORD00044,McDonald's
+REV00708,Customer_708,Loved the pizza! Will order again.,1,ORD00005,KFC
+REV00709,Customer_709,Horrible experience. Will not recommend.,2,ORD00009,KFC
+REV00710,Customer_710,Exceptional service and great taste!,3,ORD00086,Barbeque Nation
+REV00711,Customer_711,The pasta was delightful. Delivery could be quicker.,5,ORD00083,McDonald's
+REV00712,Customer_712,The pasta was delightful. Delivery could be quicker.,5,ORD00071,Domino's
+REV00713,Customer_713,Horrible experience. Will not recommend.,2,ORD00045,Domino's
+REV00714,Customer_714,The food was excellent and delivered on time.,2,ORD00035,Pizza Hut
+REV00715,Customer_715,The pasta was delightful. Delivery could be quicker.,4,ORD00087,Burger King
+REV00716,Customer_716,"The delivery was on time, but the packaging was poor.",2,ORD00002,Subway
+REV00717,Customer_717,Exceptional service and great taste!,1,ORD00017,Burger King
+REV00718,Customer_718,The pasta was delightful. Delivery could be quicker.,2,ORD00100,KFC
+REV00719,Customer_719,Exceptional service and great taste!,2,ORD00025,Subway
+REV00720,Customer_720,Loved the pizza! Will order again.,5,ORD00065,Pizza Hut
+REV00721,Customer_721,Terrible experience! Food was cold and delivery was late.,4,ORD00064,Domino's
+REV00722,Customer_722,The food was excellent and delivered on time.,1,ORD00009,Subway
+REV00723,Customer_723,Amazing biryani! Quick delivery and great taste.,5,ORD00067,Burger King
+REV00724,Customer_724,Not satisfied with the delivery time. Food was okay.,4,ORD00029,Barbeque Nation
+REV00725,Customer_725,Exceptional service and great taste!,5,ORD00010,Pizza Hut
+REV00726,Customer_726,Terrible experience! Food was cold and delivery was late.,4,ORD00094,KFC
+REV00727,Customer_727,Exceptional service and great taste!,2,ORD00073,Domino's
+REV00728,Customer_728,Good service but the food quality was average.,4,ORD00016,KFC
+REV00729,Customer_729,Amazing biryani! Quick delivery and great taste.,5,ORD00013,Burger King
+REV00730,Customer_730,Amazing biryani! Quick delivery and great taste.,4,ORD00020,Pizza Hut
+REV00731,Customer_731,Horrible experience. Will not recommend.,1,ORD00075,Pizza Hut
+REV00732,Customer_732,The pasta was delightful. Delivery could be quicker.,2,ORD00012,Burger King
+REV00733,Customer_733,Exceptional service and great taste!,3,ORD00021,Subway
+REV00734,Customer_734,Good service but the food quality was average.,3,ORD00041,Pizza Hut
+REV00735,Customer_735,Loved the pizza! Will order again.,3,ORD00085,Subway
+REV00736,Customer_736,The pasta was delightful. Delivery could be quicker.,3,ORD00031,McDonald's
+REV00737,Customer_737,"The delivery was on time, but the packaging was poor.",3,ORD00009,Pizza Hut
+REV00738,Customer_738,Exceptional service and great taste!,1,ORD00053,KFC
+REV00739,Customer_739,Terrible experience! Food was cold and delivery was late.,2,ORD00017,Domino's
+REV00740,Customer_740,Exceptional service and great taste!,1,ORD00003,KFC
+REV00741,Customer_741,Exceptional service and great taste!,3,ORD00019,Burger King
+REV00742,Customer_742,The food was excellent and delivered on time.,4,ORD00041,Burger King
+REV00743,Customer_743,Exceptional service and great taste!,4,ORD00052,McDonald's
+REV00744,Customer_744,Not satisfied with the delivery time. Food was okay.,1,ORD00046,KFC
+REV00745,Customer_745,Not satisfied with the delivery time. Food was okay.,3,ORD00071,Subway
+REV00746,Customer_746,Amazing biryani! Quick delivery and great taste.,1,ORD00014,Burger King
+REV00747,Customer_747,The food was excellent and delivered on time.,2,ORD00006,McDonald's
+REV00748,Customer_748,Not satisfied with the delivery time. Food was okay.,2,ORD00061,Barbeque Nation
+REV00749,Customer_749,Horrible experience. Will not recommend.,2,ORD00022,Pizza Hut
+REV00750,Customer_750,Horrible experience. Will not recommend.,5,ORD00037,Pizza Hut
+REV00751,Customer_751,The pasta was delightful. Delivery could be quicker.,3,ORD00069,Domino's
+REV00752,Customer_752,Amazing biryani! Quick delivery and great taste.,1,ORD00013,Domino's
+REV00753,Customer_753,Horrible experience. Will not recommend.,3,ORD00018,Burger King
+REV00754,Customer_754,Exceptional service and great taste!,1,ORD00030,Domino's
+REV00755,Customer_755,Loved the pizza! Will order again.,4,ORD00028,KFC
+REV00756,Customer_756,The food was excellent and delivered on time.,4,ORD00073,Domino's
+REV00757,Customer_757,The food was excellent and delivered on time.,3,ORD00100,Subway
+REV00758,Customer_758,Exceptional service and great taste!,5,ORD00051,KFC
+REV00759,Customer_759,Exceptional service and great taste!,1,ORD00029,Burger King
+REV00760,Customer_760,The pasta was delightful. Delivery could be quicker.,4,ORD00031,KFC
+REV00761,Customer_761,The pasta was delightful. Delivery could be quicker.,4,ORD00066,McDonald's
+REV00762,Customer_762,Amazing biryani! Quick delivery and great taste.,4,ORD00096,Domino's
+REV00763,Customer_763,Terrible experience! Food was cold and delivery was late.,5,ORD00045,Subway
+REV00764,Customer_764,"The delivery was on time, but the packaging was poor.",1,ORD00055,Burger King
+REV00765,Customer_765,Terrible experience! Food was cold and delivery was late.,4,ORD00041,Burger King
+REV00766,Customer_766,Horrible experience. Will not recommend.,5,ORD00089,Barbeque Nation
+REV00767,Customer_767,The food was excellent and delivered on time.,5,ORD00001,Subway
+REV00768,Customer_768,Amazing biryani! Quick delivery and great taste.,2,ORD00049,Pizza Hut
+REV00769,Customer_769,Exceptional service and great taste!,1,ORD00010,Subway
+REV00770,Customer_770,Horrible experience. Will not recommend.,2,ORD00006,Burger King
+REV00771,Customer_771,Not satisfied with the delivery time. Food was okay.,2,ORD00038,Domino's
+REV00772,Customer_772,Terrible experience! Food was cold and delivery was late.,4,ORD00066,McDonald's
+REV00773,Customer_773,The pasta was delightful. Delivery could be quicker.,1,ORD00054,KFC
+REV00774,Customer_774,Not satisfied with the delivery time. Food was okay.,3,ORD00093,KFC
+REV00775,Customer_775,Loved the pizza! Will order again.,5,ORD00073,KFC
+REV00776,Customer_776,Horrible experience. Will not recommend.,2,ORD00095,Burger King
+REV00777,Customer_777,Loved the pizza! Will order again.,2,ORD00048,Pizza Hut
+REV00778,Customer_778,Terrible experience! Food was cold and delivery was late.,2,ORD00062,KFC
+REV00779,Customer_779,The pasta was delightful. Delivery could be quicker.,3,ORD00100,McDonald's
+REV00780,Customer_780,Loved the pizza! Will order again.,1,ORD00091,Pizza Hut
+REV00781,Customer_781,Amazing biryani! Quick delivery and great taste.,1,ORD00030,McDonald's
+REV00782,Customer_782,Good service but the food quality was average.,2,ORD00005,Barbeque Nation
+REV00783,Customer_783,Not satisfied with the delivery time. Food was okay.,3,ORD00013,KFC
+REV00784,Customer_784,Not satisfied with the delivery time. Food was okay.,2,ORD00071,Barbeque Nation
+REV00785,Customer_785,The pasta was delightful. Delivery could be quicker.,4,ORD00091,Burger King
+REV00786,Customer_786,The food was excellent and delivered on time.,4,ORD00037,Pizza Hut
+REV00787,Customer_787,Exceptional service and great taste!,5,ORD00048,McDonald's
+REV00788,Customer_788,"The delivery was on time, but the packaging was poor.",5,ORD00051,McDonald's
+REV00789,Customer_789,The food was excellent and delivered on time.,1,ORD00031,KFC
+REV00790,Customer_790,Good service but the food quality was average.,2,ORD00096,Barbeque Nation
+REV00791,Customer_791,The pasta was delightful. Delivery could be quicker.,4,ORD00066,KFC
+REV00792,Customer_792,Horrible experience. Will not recommend.,5,ORD00090,McDonald's
+REV00793,Customer_793,Exceptional service and great taste!,4,ORD00030,McDonald's
+REV00794,Customer_794,Horrible experience. Will not recommend.,1,ORD00043,Subway
+REV00795,Customer_795,Exceptional service and great taste!,2,ORD00032,Burger King
+REV00796,Customer_796,"The delivery was on time, but the packaging was poor.",5,ORD00038,Pizza Hut
+REV00797,Customer_797,"The delivery was on time, but the packaging was poor.",3,ORD00099,Subway
+REV00798,Customer_798,Good service but the food quality was average.,4,ORD00083,Pizza Hut
+REV00799,Customer_799,Exceptional service and great taste!,5,ORD00077,Barbeque Nation
+REV00800,Customer_800,Exceptional service and great taste!,3,ORD00092,McDonald's
+REV00801,Customer_801,The food was excellent and delivered on time.,2,ORD00094,Domino's
+REV00802,Customer_802,Loved the pizza! Will order again.,2,ORD00040,Barbeque Nation
+REV00803,Customer_803,Not satisfied with the delivery time. Food was okay.,2,ORD00065,McDonald's
+REV00804,Customer_804,The pasta was delightful. Delivery could be quicker.,5,ORD00033,Pizza Hut
+REV00805,Customer_805,Loved the pizza! Will order again.,1,ORD00072,Barbeque Nation
+REV00806,Customer_806,Horrible experience. Will not recommend.,3,ORD00040,Domino's
+REV00807,Customer_807,Not satisfied with the delivery time. Food was okay.,4,ORD00078,KFC
+REV00808,Customer_808,Not satisfied with the delivery time. Food was okay.,2,ORD00054,Burger King
+REV00809,Customer_809,Terrible experience! Food was cold and delivery was late.,3,ORD00001,Subway
+REV00810,Customer_810,Terrible experience! Food was cold and delivery was late.,4,ORD00079,KFC
+REV00811,Customer_811,Not satisfied with the delivery time. Food was okay.,5,ORD00012,Subway
+REV00812,Customer_812,Good service but the food quality was average.,5,ORD00079,KFC
+REV00813,Customer_813,Amazing biryani! Quick delivery and great taste.,1,ORD00031,Pizza Hut
+REV00814,Customer_814,Not satisfied with the delivery time. Food was okay.,3,ORD00014,Domino's
+REV00815,Customer_815,Loved the pizza! Will order again.,4,ORD00028,McDonald's
+REV00816,Customer_816,"The delivery was on time, but the packaging was poor.",2,ORD00073,Pizza Hut
+REV00817,Customer_817,Exceptional service and great taste!,3,ORD00093,Burger King
+REV00818,Customer_818,"The delivery was on time, but the packaging was poor.",4,ORD00036,Pizza Hut
+REV00819,Customer_819,The food was excellent and delivered on time.,2,ORD00045,Subway
+REV00820,Customer_820,Good service but the food quality was average.,3,ORD00066,Domino's
+REV00821,Customer_821,Exceptional service and great taste!,1,ORD00048,Pizza Hut
+REV00822,Customer_822,The pasta was delightful. Delivery could be quicker.,3,ORD00089,Burger King
+REV00823,Customer_823,Good service but the food quality was average.,3,ORD00010,McDonald's
+REV00824,Customer_824,"The delivery was on time, but the packaging was poor.",2,ORD00004,Barbeque Nation
+REV00825,Customer_825,The pasta was delightful. Delivery could be quicker.,3,ORD00045,Burger King
+REV00826,Customer_826,Good service but the food quality was average.,4,ORD00006,Burger King
+REV00827,Customer_827,"The delivery was on time, but the packaging was poor.",4,ORD00055,KFC
+REV00828,Customer_828,The pasta was delightful. Delivery could be quicker.,4,ORD00036,KFC
+REV00829,Customer_829,Horrible experience. Will not recommend.,4,ORD00020,KFC
+REV00830,Customer_830,The pasta was delightful. Delivery could be quicker.,5,ORD00050,Pizza Hut
+REV00831,Customer_831,Amazing biryani! Quick delivery and great taste.,1,ORD00031,Pizza Hut
+REV00832,Customer_832,Terrible experience! Food was cold and delivery was late.,2,ORD00093,Barbeque Nation
+REV00833,Customer_833,Horrible experience. Will not recommend.,4,ORD00054,McDonald's
+REV00834,Customer_834,Amazing biryani! Quick delivery and great taste.,1,ORD00040,Subway
+REV00835,Customer_835,Amazing biryani! Quick delivery and great taste.,5,ORD00092,Burger King
+REV00836,Customer_836,Amazing biryani! Quick delivery and great taste.,5,ORD00096,Pizza Hut
+REV00837,Customer_837,Not satisfied with the delivery time. Food was okay.,2,ORD00028,Pizza Hut
+REV00838,Customer_838,Good service but the food quality was average.,3,ORD00077,McDonald's
+REV00839,Customer_839,The food was excellent and delivered on time.,1,ORD00037,Domino's
+REV00840,Customer_840,Exceptional service and great taste!,1,ORD00052,Subway
+REV00841,Customer_841,Loved the pizza! Will order again.,1,ORD00065,KFC
+REV00842,Customer_842,"The delivery was on time, but the packaging was poor.",4,ORD00052,Pizza Hut
+REV00843,Customer_843,Horrible experience. Will not recommend.,3,ORD00057,McDonald's
+REV00844,Customer_844,Loved the pizza! Will order again.,5,ORD00077,McDonald's
+REV00845,Customer_845,Terrible experience! Food was cold and delivery was late.,5,ORD00080,Barbeque Nation
+REV00846,Customer_846,Horrible experience. Will not recommend.,3,ORD00007,KFC
+REV00847,Customer_847,Exceptional service and great taste!,4,ORD00060,McDonald's
+REV00848,Customer_848,Exceptional service and great taste!,1,ORD00062,Domino's
+REV00849,Customer_849,The food was excellent and delivered on time.,2,ORD00027,Barbeque Nation
+REV00850,Customer_850,Horrible experience. Will not recommend.,3,ORD00052,Barbeque Nation
+REV00851,Customer_851,Good service but the food quality was average.,5,ORD00046,KFC
+REV00852,Customer_852,Amazing biryani! Quick delivery and great taste.,3,ORD00049,Subway
+REV00853,Customer_853,Good service but the food quality was average.,1,ORD00097,Barbeque Nation
+REV00854,Customer_854,"The delivery was on time, but the packaging was poor.",1,ORD00083,Subway
+REV00855,Customer_855,Horrible experience. Will not recommend.,5,ORD00029,Pizza Hut
+REV00856,Customer_856,Exceptional service and great taste!,5,ORD00049,Subway
+REV00857,Customer_857,Terrible experience! Food was cold and delivery was late.,1,ORD00046,Barbeque Nation
+REV00858,Customer_858,Amazing biryani! Quick delivery and great taste.,2,ORD00064,Burger King
+REV00859,Customer_859,Not satisfied with the delivery time. Food was okay.,2,ORD00040,McDonald's
+REV00860,Customer_860,The pasta was delightful. Delivery could be quicker.,5,ORD00097,McDonald's
+REV00861,Customer_861,"The delivery was on time, but the packaging was poor.",1,ORD00022,McDonald's
+REV00862,Customer_862,The food was excellent and delivered on time.,2,ORD00026,KFC
+REV00863,Customer_863,Loved the pizza! Will order again.,3,ORD00067,McDonald's
+REV00864,Customer_864,Terrible experience! Food was cold and delivery was late.,1,ORD00064,Barbeque Nation
+REV00865,Customer_865,Not satisfied with the delivery time. Food was okay.,4,ORD00066,Subway
+REV00866,Customer_866,Amazing biryani! Quick delivery and great taste.,3,ORD00032,Domino's
+REV00867,Customer_867,"The delivery was on time, but the packaging was poor.",5,ORD00055,Domino's
+REV00868,Customer_868,Good service but the food quality was average.,1,ORD00013,Subway
+REV00869,Customer_869,The pasta was delightful. Delivery could be quicker.,4,ORD00049,Domino's
+REV00870,Customer_870,Terrible experience! Food was cold and delivery was late.,3,ORD00037,KFC
+REV00871,Customer_871,Not satisfied with the delivery time. Food was okay.,2,ORD00075,Subway
+REV00872,Customer_872,"The delivery was on time, but the packaging was poor.",5,ORD00085,KFC
+REV00873,Customer_873,Loved the pizza! Will order again.,3,ORD00065,Barbeque Nation
+REV00874,Customer_874,Loved the pizza! Will order again.,5,ORD00042,Subway
+REV00875,Customer_875,Good service but the food quality was average.,2,ORD00082,KFC
+REV00876,Customer_876,Good service but the food quality was average.,5,ORD00025,Pizza Hut
+REV00877,Customer_877,The food was excellent and delivered on time.,1,ORD00044,Domino's
+REV00878,Customer_878,The food was excellent and delivered on time.,5,ORD00008,McDonald's
+REV00879,Customer_879,Exceptional service and great taste!,5,ORD00087,McDonald's
+REV00880,Customer_880,Exceptional service and great taste!,4,ORD00088,Domino's
+REV00881,Customer_881,The food was excellent and delivered on time.,2,ORD00012,Subway
+REV00882,Customer_882,Amazing biryani! Quick delivery and great taste.,4,ORD00094,Burger King
+REV00883,Customer_883,Amazing biryani! Quick delivery and great taste.,4,ORD00027,KFC
+REV00884,Customer_884,Amazing biryani! Quick delivery and great taste.,3,ORD00074,Pizza Hut
+REV00885,Customer_885,"The delivery was on time, but the packaging was poor.",1,ORD00020,Burger King
+REV00886,Customer_886,Amazing biryani! Quick delivery and great taste.,1,ORD00097,McDonald's
+REV00887,Customer_887,Good service but the food quality was average.,1,ORD00060,KFC
+REV00888,Customer_888,The pasta was delightful. Delivery could be quicker.,2,ORD00068,Pizza Hut
+REV00889,Customer_889,Terrible experience! Food was cold and delivery was late.,5,ORD00076,Burger King
+REV00890,Customer_890,"The delivery was on time, but the packaging was poor.",1,ORD00040,Domino's
+REV00891,Customer_891,Exceptional service and great taste!,3,ORD00034,Subway
+REV00892,Customer_892,"The delivery was on time, but the packaging was poor.",1,ORD00017,Pizza Hut
+REV00893,Customer_893,Horrible experience. Will not recommend.,3,ORD00078,Burger King
+REV00894,Customer_894,Horrible experience. Will not recommend.,4,ORD00093,KFC
+REV00895,Customer_895,"The delivery was on time, but the packaging was poor.",3,ORD00045,Burger King
+REV00896,Customer_896,Loved the pizza! Will order again.,5,ORD00015,Barbeque Nation
+REV00897,Customer_897,Horrible experience. Will not recommend.,4,ORD00022,KFC
+REV00898,Customer_898,"The delivery was on time, but the packaging was poor.",4,ORD00084,Burger King
+REV00899,Customer_899,Exceptional service and great taste!,1,ORD00075,KFC
+REV00900,Customer_900,Not satisfied with the delivery time. Food was okay.,4,ORD00075,KFC
+REV00901,Customer_901,Amazing biryani! Quick delivery and great taste.,5,ORD00066,Pizza Hut
+REV00902,Customer_902,Not satisfied with the delivery time. Food was okay.,2,ORD00019,Barbeque Nation
+REV00903,Customer_903,Exceptional service and great taste!,3,ORD00100,Domino's
+REV00904,Customer_904,Terrible experience! Food was cold and delivery was late.,3,ORD00061,McDonald's
+REV00905,Customer_905,Not satisfied with the delivery time. Food was okay.,1,ORD00034,Subway
+REV00906,Customer_906,Amazing biryani! Quick delivery and great taste.,1,ORD00043,Barbeque Nation
+REV00907,Customer_907,Good service but the food quality was average.,5,ORD00096,Domino's
+REV00908,Customer_908,The food was excellent and delivered on time.,5,ORD00015,Pizza Hut
+REV00909,Customer_909,Not satisfied with the delivery time. Food was okay.,1,ORD00053,Burger King
+REV00910,Customer_910,"The delivery was on time, but the packaging was poor.",2,ORD00032,KFC
+REV00911,Customer_911,Exceptional service and great taste!,1,ORD00055,Domino's
+REV00912,Customer_912,Terrible experience! Food was cold and delivery was late.,1,ORD00071,Domino's
+REV00913,Customer_913,The food was excellent and delivered on time.,1,ORD00010,McDonald's
+REV00914,Customer_914,Horrible experience. Will not recommend.,2,ORD00082,Barbeque Nation
+REV00915,Customer_915,Loved the pizza! Will order again.,4,ORD00034,Burger King
+REV00916,Customer_916,"The delivery was on time, but the packaging was poor.",5,ORD00004,Domino's
+REV00917,Customer_917,Amazing biryani! Quick delivery and great taste.,2,ORD00064,McDonald's
+REV00918,Customer_918,Not satisfied with the delivery time. Food was okay.,3,ORD00068,KFC
+REV00919,Customer_919,Amazing biryani! Quick delivery and great taste.,5,ORD00046,Domino's
+REV00920,Customer_920,Amazing biryani! Quick delivery and great taste.,2,ORD00091,Barbeque Nation
+REV00921,Customer_921,The pasta was delightful. Delivery could be quicker.,2,ORD00016,Pizza Hut
+REV00922,Customer_922,"The delivery was on time, but the packaging was poor.",4,ORD00020,Pizza Hut
+REV00923,Customer_923,The food was excellent and delivered on time.,3,ORD00032,Domino's
+REV00924,Customer_924,Terrible experience! Food was cold and delivery was late.,4,ORD00048,Domino's
+REV00925,Customer_925,The pasta was delightful. Delivery could be quicker.,4,ORD00026,Pizza Hut
+REV00926,Customer_926,Loved the pizza! Will order again.,3,ORD00075,KFC
+REV00927,Customer_927,Terrible experience! Food was cold and delivery was late.,1,ORD00071,Domino's
+REV00928,Customer_928,Loved the pizza! Will order again.,1,ORD00010,Subway
+REV00929,Customer_929,"The delivery was on time, but the packaging was poor.",1,ORD00040,KFC
+REV00930,Customer_930,Exceptional service and great taste!,2,ORD00047,Barbeque Nation
+REV00931,Customer_931,Not satisfied with the delivery time. Food was okay.,1,ORD00045,Domino's
+REV00932,Customer_932,Terrible experience! Food was cold and delivery was late.,5,ORD00093,Burger King
+REV00933,Customer_933,Loved the pizza! Will order again.,4,ORD00033,Burger King
+REV00934,Customer_934,Loved the pizza! Will order again.,2,ORD00051,KFC
+REV00935,Customer_935,The pasta was delightful. Delivery could be quicker.,4,ORD00043,McDonald's
+REV00936,Customer_936,The pasta was delightful. Delivery could be quicker.,5,ORD00090,KFC
+REV00937,Customer_937,The food was excellent and delivered on time.,4,ORD00054,Domino's
+REV00938,Customer_938,Exceptional service and great taste!,5,ORD00006,Domino's
+REV00939,Customer_939,Terrible experience! Food was cold and delivery was late.,5,ORD00014,KFC
+REV00940,Customer_940,Loved the pizza! Will order again.,4,ORD00069,KFC
+REV00941,Customer_941,Not satisfied with the delivery time. Food was okay.,1,ORD00019,Subway
+REV00942,Customer_942,Exceptional service and great taste!,2,ORD00072,Burger King
+REV00943,Customer_943,Loved the pizza! Will order again.,2,ORD00097,Barbeque Nation
+REV00944,Customer_944,Amazing biryani! Quick delivery and great taste.,2,ORD00044,Pizza Hut
+REV00945,Customer_945,"The delivery was on time, but the packaging was poor.",4,ORD00052,Subway
+REV00946,Customer_946,Exceptional service and great taste!,4,ORD00022,Burger King
+REV00947,Customer_947,Exceptional service and great taste!,2,ORD00008,Burger King
+REV00948,Customer_948,Not satisfied with the delivery time. Food was okay.,5,ORD00060,McDonald's
+REV00949,Customer_949,Terrible experience! Food was cold and delivery was late.,5,ORD00034,Burger King
+REV00950,Customer_950,Loved the pizza! Will order again.,4,ORD00007,KFC
+REV00951,Customer_951,Not satisfied with the delivery time. Food was okay.,3,ORD00028,Burger King
+REV00952,Customer_952,Exceptional service and great taste!,2,ORD00030,Subway
+REV00953,Customer_953,Amazing biryani! Quick delivery and great taste.,4,ORD00037,Burger King
+REV00954,Customer_954,The food was excellent and delivered on time.,3,ORD00020,Pizza Hut
+REV00955,Customer_955,The food was excellent and delivered on time.,1,ORD00081,Barbeque Nation
+REV00956,Customer_956,Terrible experience! Food was cold and delivery was late.,1,ORD00054,McDonald's
+REV00957,Customer_957,The pasta was delightful. Delivery could be quicker.,4,ORD00006,Subway
+REV00958,Customer_958,Not satisfied with the delivery time. Food was okay.,1,ORD00080,Pizza Hut
+REV00959,Customer_959,The pasta was delightful. Delivery could be quicker.,2,ORD00007,McDonald's
+REV00960,Customer_960,"The delivery was on time, but the packaging was poor.",2,ORD00031,McDonald's
+REV00961,Customer_961,The food was excellent and delivered on time.,2,ORD00035,McDonald's
+REV00962,Customer_962,Amazing biryani! Quick delivery and great taste.,4,ORD00070,KFC
+REV00963,Customer_963,Exceptional service and great taste!,2,ORD00099,McDonald's
+REV00964,Customer_964,Terrible experience! Food was cold and delivery was late.,3,ORD00024,Subway
+REV00965,Customer_965,The food was excellent and delivered on time.,4,ORD00038,Domino's
+REV00966,Customer_966,Good service but the food quality was average.,1,ORD00073,McDonald's
+REV00967,Customer_967,Amazing biryani! Quick delivery and great taste.,2,ORD00058,Domino's
+REV00968,Customer_968,The pasta was delightful. Delivery could be quicker.,2,ORD00042,KFC
+REV00969,Customer_969,Amazing biryani! Quick delivery and great taste.,2,ORD00047,Subway
+REV00970,Customer_970,Terrible experience! Food was cold and delivery was late.,2,ORD00089,McDonald's
+REV00971,Customer_971,Good service but the food quality was average.,3,ORD00053,Burger King
+REV00972,Customer_972,Exceptional service and great taste!,5,ORD00050,KFC
+REV00973,Customer_973,Terrible experience! Food was cold and delivery was late.,4,ORD00017,Domino's
+REV00974,Customer_974,Terrible experience! Food was cold and delivery was late.,4,ORD00045,McDonald's
+REV00975,Customer_975,Loved the pizza! Will order again.,2,ORD00072,Burger King
+REV00976,Customer_976,Amazing biryani! Quick delivery and great taste.,4,ORD00044,Subway
+REV00977,Customer_977,Loved the pizza! Will order again.,4,ORD00028,McDonald's
+REV00978,Customer_978,"The delivery was on time, but the packaging was poor.",4,ORD00031,Burger King
+REV00979,Customer_979,The food was excellent and delivered on time.,3,ORD00041,Pizza Hut
+REV00980,Customer_980,Good service but the food quality was average.,3,ORD00026,Pizza Hut
+REV00981,Customer_981,The pasta was delightful. Delivery could be quicker.,1,ORD00084,Burger King
+REV00982,Customer_982,The pasta was delightful. Delivery could be quicker.,3,ORD00096,KFC
+REV00983,Customer_983,Exceptional service and great taste!,3,ORD00038,Barbeque Nation
+REV00984,Customer_984,"The delivery was on time, but the packaging was poor.",2,ORD00064,Domino's
+REV00985,Customer_985,Exceptional service and great taste!,3,ORD00043,Pizza Hut
+REV00986,Customer_986,The food was excellent and delivered on time.,4,ORD00079,Subway
+REV00987,Customer_987,Good service but the food quality was average.,4,ORD00060,Pizza Hut
+REV00988,Customer_988,Horrible experience. Will not recommend.,2,ORD00060,McDonald's
+REV00989,Customer_989,Not satisfied with the delivery time. Food was okay.,1,ORD00046,KFC
+REV00990,Customer_990,"The delivery was on time, but the packaging was poor.",1,ORD00046,Domino's
+REV00991,Customer_991,Horrible experience. Will not recommend.,4,ORD00091,Barbeque Nation
+REV00992,Customer_992,Not satisfied with the delivery time. Food was okay.,3,ORD00053,Domino's
+REV00993,Customer_993,Horrible experience. Will not recommend.,2,ORD00030,KFC
+REV00994,Customer_994,Exceptional service and great taste!,4,ORD00044,Domino's
+REV00995,Customer_995,"The delivery was on time, but the packaging was poor.",4,ORD00068,Burger King
+REV00996,Customer_996,Exceptional service and great taste!,5,ORD00099,Barbeque Nation
+REV00997,Customer_997,Terrible experience! Food was cold and delivery was late.,3,ORD00048,Domino's
+REV00998,Customer_998,Good service but the food quality was average.,3,ORD00048,Domino's
+REV00999,Customer_999,Amazing biryani! Quick delivery and great taste.,5,ORD00044,Burger King
+REV01000,Customer_1000,The food was excellent and delivered on time.,5,ORD00037,KFC
